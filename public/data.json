@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-03T11:24:37.308390+07:00",
-  "lastUpdatedStr": "11:24 03/12/2026",
-  "nextUpdate": "2026-12-03T12:24:37.308390+07:00",
+  "lastUpdated": "2026-12-03T13:29:23.260561+07:00",
+  "lastUpdatedStr": "13:29 03/12/2026",
+  "nextUpdate": "2026-12-03T14:29:23.260561+07:00",
   "tradingDate": "2026-12-03",
   "totalFunds": 30,
   "failedFunds": [],
@@ -16,9 +16,9 @@
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.7,
       "totalAssetBillion": 118.6,
-      "rednessIndex": 1.2866,
-      "estimatedNavChange": -1.2398,
-      "estimatedNav": 10447.05,
+      "rednessIndex": 0.9932,
+      "estimatedNavChange": -0.9409,
+      "estimatedNav": 10478.67,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
@@ -67,45 +67,45 @@
           "stockCode": "VIC",
           "industry": "Bất động sản",
           "netAssetPercent": 17.81,
-          "price": 229.4,
-          "changeFromPrevious": -8.3,
-          "changeFromPreviousPercent": -3.49,
+          "price": 233.7,
+          "changeFromPrevious": -4.0,
+          "changeFromPreviousPercent": -1.68,
           "isRed": true
         },
         {
           "stockCode": "VHM",
           "industry": "Bất động sản",
           "netAssetPercent": 7.94,
-          "price": 55.8,
-          "changeFromPrevious": -3.2,
-          "changeFromPreviousPercent": -5.42,
+          "price": 55.9,
+          "changeFromPrevious": -3.1,
+          "changeFromPreviousPercent": -5.25,
           "isRed": true
         },
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.91,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.36,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.2,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         },
         {
@@ -121,9 +121,9 @@
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 3.11,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
@@ -139,18 +139,18 @@
           "stockCode": "VNM",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 2.82,
-          "price": 55.0,
-          "changeFromPrevious": 0.7,
-          "changeFromPreviousPercent": 1.29,
+          "price": 54.9,
+          "changeFromPrevious": 0.6,
+          "changeFromPreviousPercent": 1.11,
           "isRed": false
         },
         {
           "stockCode": "STB",
           "industry": "Ngân hàng",
           "netAssetPercent": 2.67,
-          "price": 69.9,
-          "changeFromPrevious": -1.6,
-          "changeFromPreviousPercent": -2.24,
+          "price": 69.6,
+          "changeFromPrevious": -1.9,
+          "changeFromPreviousPercent": -2.66,
           "isRed": true
         }
       ],
@@ -224,6 +224,202 @@
       "closedOrderBookAt": "14:40"
     },
     {
+      "code": "LHCDF",
+      "name": "QUỸ ĐẦU TƯ NĂNG ĐỘNG LIGHTHOUSE",
+      "shortName": "LHCDF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 10464.56,
+      "navToPrevious": 0.89,
+      "riskLevel": "Trung bình-Cao",
+      "managementFee": 1.5,
+      "totalAssetBillion": 53.8,
+      "rednessIndex": 0.9844,
+      "estimatedNavChange": -0.9724,
+      "estimatedNav": 10362.8,
+      "badge": {
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
+      },
+      "performance": {
+        "navTo1Months": -3.9,
+        "navTo3Months": -6.79,
+        "navTo6Months": -11.34,
+        "navTo12Months": -11.38,
+        "navTo24Months": -1.86,
+        "navTo36Months": null,
+        "navTo60Months": null,
+        "navTo7Years": null,
+        "navToEstablish": 4.65,
+        "annualizedReturn36Months": null
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 6 tháng",
+            "months_min": 0,
+            "fee_pct": 0.5
+          },
+          {
+            "label": "6-9 tháng",
+            "months_min": 6,
+            "fee_pct": 0.3
+          },
+          {
+            "label": "9-12 tháng",
+            "months_min": 9,
+            "fee_pct": 0.15
+          },
+          {
+            "label": ">= 12 tháng",
+            "months_min": 12,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.5
+      },
+      "topHoldings": [
+        {
+          "stockCode": "NAB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 18.04,
+          "price": 12.25,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -2.0,
+          "isRed": true
+        },
+        {
+          "stockCode": "DBD",
+          "industry": "Chăm sóc sức khỏe",
+          "netAssetPercent": 10.59,
+          "price": 41.8,
+          "changeFromPrevious": -1.0,
+          "changeFromPreviousPercent": -2.34,
+          "isRed": true
+        },
+        {
+          "stockCode": "KDH",
+          "industry": "Bất động sản",
+          "netAssetPercent": 5.11,
+          "price": 13.55,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.81,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 4.8,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.66,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        },
+        {
+          "stockCode": "NTP",
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "netAssetPercent": 4.65,
+          "price": 52.5,
+          "changeFromPrevious": -0.8,
+          "changeFromPreviousPercent": -1.5,
+          "isRed": true
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 4.25,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
+          "isRed": true
+        },
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.02,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
+          "isRed": true
+        },
+        {
+          "stockCode": "VIX",
+          "industry": "Chứng khoán",
+          "netAssetPercent": 3.73,
+          "price": 11.8,
+          "changeFromPrevious": -0.15,
+          "changeFromPreviousPercent": -1.26,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 31.22
+        },
+        {
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "assetPercent": 11.77
+        },
+        {
+          "industry": "Chăm sóc sức khỏe",
+          "assetPercent": 10.59
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 9.2
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 6.51
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 6.5
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 4.25
+        },
+        {
+          "industry": "Xây dựng",
+          "assetPercent": 3.44
+        },
+        {
+          "industry": "Bán buôn",
+          "assetPercent": 3.38
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 2.11
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 1.5
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 0.73
+        },
+        {
+          "industry": "Sản xuất Phụ trợ",
+          "assetPercent": 0.43
+        }
+      ],
+      "website": "https://lighthousecapital.com.vn/",
+      "closedOrderBookAt": "14:30"
+    },
+    {
       "code": "UVEEF",
       "name": "QUỸ ĐẦU TƯ CỔ PHIẾU UNITED ESG VIỆT NAM",
       "shortName": "UVEEF",
@@ -233,9 +429,9 @@
       "riskLevel": "Cao",
       "managementFee": 1.75,
       "totalAssetBillion": 641.8,
-      "rednessIndex": 1.195,
-      "estimatedNavChange": -1.1866,
-      "estimatedNav": 15146.76,
+      "rednessIndex": 0.8904,
+      "estimatedNavChange": -0.8735,
+      "estimatedNav": 15194.75,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
@@ -279,18 +475,18 @@
           "stockCode": "VIC",
           "industry": "Bất động sản",
           "netAssetPercent": 18.85,
-          "price": 229.4,
-          "changeFromPrevious": -8.3,
-          "changeFromPreviousPercent": -3.49,
+          "price": 233.7,
+          "changeFromPrevious": -4.0,
+          "changeFromPreviousPercent": -1.68,
           "isRed": true
         },
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.54,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
@@ -306,18 +502,18 @@
           "stockCode": "VHM",
           "industry": "Bất động sản",
           "netAssetPercent": 4.53,
-          "price": 55.8,
-          "changeFromPrevious": -3.2,
-          "changeFromPreviousPercent": -5.42,
+          "price": 55.9,
+          "changeFromPrevious": -3.1,
+          "changeFromPreviousPercent": -5.25,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.51,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -333,36 +529,36 @@
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 4.06,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "GMD",
           "industry": "Vận tải - Kho bãi",
           "netAssetPercent": 3.71,
-          "price": 48.0,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -0.93,
+          "price": 47.95,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -1.03,
           "isRed": true
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.71,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.37,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         }
       ],
@@ -449,9 +645,9 @@
       "riskLevel": "Cao",
       "managementFee": 1.3,
       "totalAssetBillion": 2493.8,
-      "rednessIndex": 1.1815,
-      "estimatedNavChange": -1.1611,
-      "estimatedNav": 11313.1,
+      "rednessIndex": 0.8523,
+      "estimatedNavChange": -0.82,
+      "estimatedNav": 11352.14,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
@@ -490,36 +686,36 @@
           "stockCode": "VIC",
           "industry": "Bất động sản",
           "netAssetPercent": 19.59,
-          "price": 229.4,
-          "changeFromPrevious": -8.3,
-          "changeFromPreviousPercent": -3.49,
+          "price": 233.7,
+          "changeFromPrevious": -4.0,
+          "changeFromPreviousPercent": -1.68,
           "isRed": true
         },
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 8.19,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
           "stockCode": "VHM",
           "industry": "Bất động sản",
           "netAssetPercent": 6.13,
-          "price": 55.8,
-          "changeFromPrevious": -3.2,
-          "changeFromPreviousPercent": -5.42,
+          "price": 55.9,
+          "changeFromPrevious": -3.1,
+          "changeFromPreviousPercent": -5.25,
           "isRed": true
         },
         {
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.77,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         },
         {
@@ -535,18 +731,18 @@
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.73,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "BID",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.47,
-          "price": 29.85,
-          "changeFromPrevious": -0.05,
-          "changeFromPreviousPercent": -0.17,
+          "price": 29.8,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.33,
           "isRed": true
         },
         {
@@ -562,18 +758,18 @@
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 2.88,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 2.82,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         }
       ],
@@ -656,9 +852,9 @@
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.75,
       "totalAssetBillion": 422.9,
-      "rednessIndex": 1.0939,
-      "estimatedNavChange": -1.0846,
-      "estimatedNav": 18044.15,
+      "rednessIndex": 0.8364,
+      "estimatedNavChange": -0.8271,
+      "estimatedNav": 18091.12,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
@@ -702,36 +898,36 @@
           "stockCode": "VIC",
           "industry": "Bất động sản",
           "netAssetPercent": 15.55,
-          "price": 229.4,
-          "changeFromPrevious": -8.3,
-          "changeFromPreviousPercent": -3.49,
+          "price": 233.7,
+          "changeFromPrevious": -4.0,
+          "changeFromPreviousPercent": -1.68,
           "isRed": true
         },
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 8.58,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 5.11,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "VHM",
           "industry": "Bất động sản",
           "netAssetPercent": 4.73,
-          "price": 55.8,
-          "changeFromPrevious": -3.2,
-          "changeFromPreviousPercent": -5.42,
+          "price": 55.9,
+          "changeFromPrevious": -3.1,
+          "changeFromPreviousPercent": -5.25,
           "isRed": true
         },
         {
@@ -765,27 +961,27 @@
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.67,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.44,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "MSN",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 3.29,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
+          "price": 67.7,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -0.73,
           "isRed": true
         }
       ],
@@ -860,9 +1056,9 @@
       "riskLevel": "Trung bình",
       "managementFee": 1.95,
       "totalAssetBillion": 5710.6,
-      "rednessIndex": 0.8939,
-      "estimatedNavChange": -0.8714,
-      "estimatedNav": 87337.82,
+      "rednessIndex": 0.7553,
+      "estimatedNavChange": -0.7218,
+      "estimatedNav": 87469.62,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
@@ -906,36 +1102,36 @@
           "stockCode": "VIC",
           "industry": "Bất động sản",
           "netAssetPercent": 11.75,
-          "price": 229.4,
-          "changeFromPrevious": -8.3,
-          "changeFromPreviousPercent": -3.49,
+          "price": 233.7,
+          "changeFromPrevious": -4.0,
+          "changeFromPreviousPercent": -1.68,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 6.98,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "BID",
           "industry": "Ngân hàng",
           "netAssetPercent": 6.96,
-          "price": 29.85,
-          "changeFromPrevious": -0.05,
-          "changeFromPreviousPercent": -0.17,
+          "price": 29.8,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.33,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 6.14,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
@@ -951,27 +1147,27 @@
           "stockCode": "VHM",
           "industry": "Bất động sản",
           "netAssetPercent": 4.56,
-          "price": 55.8,
-          "changeFromPrevious": -3.2,
-          "changeFromPreviousPercent": -5.42,
+          "price": 55.9,
+          "changeFromPrevious": -3.1,
+          "changeFromPreviousPercent": -5.25,
           "isRed": true
         },
         {
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.4,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.24,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -987,9 +1183,9 @@
           "stockCode": "GMD",
           "industry": "Vận tải - Kho bãi",
           "netAssetPercent": 2.79,
-          "price": 48.0,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -0.93,
+          "price": 47.95,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -1.03,
           "isRed": true
         }
       ],
@@ -1079,205 +1275,6 @@
       "closedOrderBookAt": "14:30"
     },
     {
-      "code": "MAGEF",
-      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TĂNG TRƯỞNG MIRAE ASSET VIỆT NAM",
-      "shortName": "MAGEF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 19793.17,
-      "navToPrevious": 1.37,
-      "riskLevel": "Cao",
-      "managementFee": 1.75,
-      "totalAssetBillion": 563.2,
-      "rednessIndex": 0.7129,
-      "estimatedNavChange": -0.6763,
-      "estimatedNav": 19659.31,
-      "badge": {
-        "emoji": "🟡",
-        "label": "Đỏ nhẹ",
-        "color": "yellow"
-      },
-      "performance": {
-        "navTo1Months": -3.83,
-        "navTo3Months": -8.02,
-        "navTo6Months": -8.63,
-        "navTo12Months": -7.56,
-        "navTo24Months": 18.63,
-        "navTo36Months": 48.24,
-        "navTo60Months": 23.3,
-        "navTo7Years": 102.24,
-        "navToEstablish": 97.93,
-        "annualizedReturn36Months": 14.02
-      },
-      "fees": {
-        "buyPct": 0.75,
-        "sell": [
-          {
-            "label": "< 12 tháng",
-            "months_min": 0,
-            "fee_pct": 1.25
-          },
-          {
-            "label": ">= 12 tháng",
-            "months_min": 12,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.75
-      },
-      "topHoldings": [
-        {
-          "stockCode": "VIC",
-          "industry": "Bất động sản",
-          "netAssetPercent": 11.89,
-          "price": 229.4,
-          "changeFromPrevious": -8.3,
-          "changeFromPreviousPercent": -3.49,
-          "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 10.1,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.12,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        },
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.87,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 4.76,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "TCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.74,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "VPB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.53,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "VEA",
-          "industry": "Sản xuất Thiết bị, máy móc",
-          "netAssetPercent": 4.38,
-          "price": 31.2,
-          "changeFromPrevious": -0.3,
-          "changeFromPreviousPercent": -0.95,
-          "isRed": true
-        },
-        {
-          "stockCode": "MSN",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 4.34,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
-          "isRed": true
-        },
-        {
-          "stockCode": "VCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.0,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 30.78
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 19.37
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 10.1
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 6.85
-        },
-        {
-          "industry": "Bán lẻ",
-          "assetPercent": 4.76
-        },
-        {
-          "industry": "Sản xuất Thiết bị, máy móc",
-          "assetPercent": 4.38
-        },
-        {
-          "industry": "Chứng khoán",
-          "assetPercent": 3.03
-        },
-        {
-          "industry": "Khai khoáng",
-          "assetPercent": 1.88
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 1.86
-        },
-        {
-          "industry": "Bán buôn",
-          "assetPercent": 1.8
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 1.68
-        },
-        {
-          "industry": "Khác",
-          "assetPercent": 1.13
-        },
-        {
-          "industry": "Tiện ích",
-          "assetPercent": 0.82
-        },
-        {
-          "industry": "Bảo hiểm",
-          "assetPercent": 0.49
-        }
-      ],
-      "website": "http://fundmanagement-miraeasset.com.vn/pages/thong-tin-chung",
-      "closedOrderBookAt": "11:00"
-    },
-    {
       "code": "VLGF",
       "name": "QUỸ ĐẦU TƯ TĂNG TRƯỞNG DÀI HẠN VIỆT NAM",
       "shortName": "VLGF",
@@ -1287,9 +1284,9 @@
       "riskLevel": "Trung bình",
       "managementFee": 1.5,
       "totalAssetBillion": 3781.9,
-      "rednessIndex": 0.6949,
-      "estimatedNavChange": -0.6949,
-      "estimatedNav": 11175.29,
+      "rednessIndex": 0.733,
+      "estimatedNavChange": -0.733,
+      "estimatedNav": 11171.0,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
@@ -1328,27 +1325,27 @@
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 14.8,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "MSN",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 7.77,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
+          "price": 67.7,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -0.73,
           "isRed": true
         },
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 7.47,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
@@ -1364,36 +1361,36 @@
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.83,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.68,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "GMD",
           "industry": "Vận tải - Kho bãi",
           "netAssetPercent": 4.61,
-          "price": 48.0,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -0.93,
+          "price": 47.95,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -1.03,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.37,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -1409,9 +1406,9 @@
           "stockCode": "DGW",
           "industry": "Bán buôn",
           "netAssetPercent": 3.91,
-          "price": 36.8,
-          "changeFromPrevious": -0.85,
-          "changeFromPreviousPercent": -2.26,
+          "price": 36.7,
+          "changeFromPrevious": -0.95,
+          "changeFromPreviousPercent": -2.52,
           "isRed": true
         }
       ],
@@ -1465,230 +1462,34 @@
       "closedOrderBookAt": "14:40"
     },
     {
-      "code": "LHCDF",
-      "name": "QUỸ ĐẦU TƯ NĂNG ĐỘNG LIGHTHOUSE",
-      "shortName": "LHCDF",
+      "code": "VEOF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU DOANH NGHIỆP HÀNG ĐẦU VINACAPITAL",
+      "shortName": "VEOF",
       "fundType": "Quỹ cổ phiếu",
-      "nav": 10464.56,
-      "navToPrevious": 0.89,
-      "riskLevel": "Trung bình-Cao",
-      "managementFee": 1.5,
-      "totalAssetBillion": 53.8,
-      "rednessIndex": 0.6347,
-      "estimatedNavChange": -0.5967,
-      "estimatedNav": 10402.12,
-      "badge": {
-        "emoji": "🟡",
-        "label": "Đỏ nhẹ",
-        "color": "yellow"
-      },
-      "performance": {
-        "navTo1Months": -3.9,
-        "navTo3Months": -6.79,
-        "navTo6Months": -11.34,
-        "navTo12Months": -11.38,
-        "navTo24Months": -1.86,
-        "navTo36Months": null,
-        "navTo60Months": null,
-        "navTo7Years": null,
-        "navToEstablish": 4.65,
-        "annualizedReturn36Months": null
-      },
-      "fees": {
-        "buyPct": 0.0,
-        "sell": [
-          {
-            "label": "< 6 tháng",
-            "months_min": 0,
-            "fee_pct": 0.5
-          },
-          {
-            "label": "6-9 tháng",
-            "months_min": 6,
-            "fee_pct": 0.3
-          },
-          {
-            "label": "9-12 tháng",
-            "months_min": 9,
-            "fee_pct": 0.15
-          },
-          {
-            "label": ">= 12 tháng",
-            "months_min": 12,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.5
-      },
-      "topHoldings": [
-        {
-          "stockCode": "NAB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 18.04,
-          "price": 12.45,
-          "changeFromPrevious": -0.05,
-          "changeFromPreviousPercent": -0.4,
-          "isRed": true
-        },
-        {
-          "stockCode": "DBD",
-          "industry": "Chăm sóc sức khỏe",
-          "netAssetPercent": 10.59,
-          "price": 41.8,
-          "changeFromPrevious": -1.0,
-          "changeFromPreviousPercent": -2.34,
-          "isRed": true
-        },
-        {
-          "stockCode": "KDH",
-          "industry": "Bất động sản",
-          "netAssetPercent": 5.11,
-          "price": 13.5,
-          "changeFromPrevious": -0.3,
-          "changeFromPreviousPercent": -2.17,
-          "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 4.8,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.66,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
-        },
-        {
-          "stockCode": "NTP",
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 4.65,
-          "price": 53.6,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.56,
-          "isRed": false
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 4.25,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.02,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        },
-        {
-          "stockCode": "VIX",
-          "industry": "Chứng khoán",
-          "netAssetPercent": 3.73,
-          "price": 11.85,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.84,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 31.22
-        },
-        {
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "assetPercent": 11.77
-        },
-        {
-          "industry": "Chăm sóc sức khỏe",
-          "assetPercent": 10.59
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 9.2
-        },
-        {
-          "industry": "Chứng khoán",
-          "assetPercent": 6.51
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 6.5
-        },
-        {
-          "industry": "Bán lẻ",
-          "assetPercent": 4.25
-        },
-        {
-          "industry": "Xây dựng",
-          "assetPercent": 3.44
-        },
-        {
-          "industry": "Bán buôn",
-          "assetPercent": 3.38
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 2.11
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 1.5
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 0.73
-        },
-        {
-          "industry": "Sản xuất Phụ trợ",
-          "assetPercent": 0.43
-        }
-      ],
-      "website": "https://lighthousecapital.com.vn/",
-      "closedOrderBookAt": "14:30"
-    },
-    {
-      "code": "VESAF",
-      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TĂNG TRƯỞNG CHIẾN LƯỢC VINACAPITAL",
-      "shortName": "VESAF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 29544.39,
-      "navToPrevious": 0.44,
+      "nav": 31021.36,
+      "navToPrevious": 0.77,
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.75,
-      "totalAssetBillion": 2257.5,
-      "rednessIndex": 0.555,
-      "estimatedNavChange": -0.5147,
-      "estimatedNav": 29392.33,
+      "totalAssetBillion": 1545.5,
+      "rednessIndex": 0.6566,
+      "estimatedNavChange": -0.6423,
+      "estimatedNav": 30822.11,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
         "color": "yellow"
       },
       "performance": {
-        "navTo1Months": -4.57,
-        "navTo3Months": -8.7,
-        "navTo6Months": -12.81,
-        "navTo12Months": -12.25,
-        "navTo24Months": -3.86,
-        "navTo36Months": 17.26,
-        "navTo60Months": 11.89,
-        "navTo7Years": 135.56,
-        "navToEstablish": 195.44,
-        "annualizedReturn36Months": 5.45
+        "navTo1Months": -3.18,
+        "navTo3Months": -6.54,
+        "navTo6Months": -10.54,
+        "navTo12Months": -11.12,
+        "navTo24Months": 2.19,
+        "navTo36Months": 28.11,
+        "navTo60Months": 16.01,
+        "navTo7Years": 107.32,
+        "navToEstablish": 210.21,
+        "annualizedReturn36Months": 8.61
       },
       "fees": {
         "buyPct": 0.0,
@@ -1715,153 +1516,538 @@
         {
           "stockCode": "MBB",
           "industry": "Ngân hàng",
-          "netAssetPercent": 6.42,
+          "netAssetPercent": 7.93,
           "price": 18.3,
           "changeFromPrevious": -0.25,
           "changeFromPreviousPercent": -1.35,
           "isRed": true
         },
         {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 6.36,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "BVH",
-          "industry": "Bảo hiểm",
-          "netAssetPercent": 6.15,
-          "price": 56.5,
-          "changeFromPrevious": -0.6,
-          "changeFromPreviousPercent": -1.05,
-          "isRed": true
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 5.96,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "VCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.43,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
-          "isRed": true
-        },
-        {
           "stockCode": "CTG",
           "industry": "Ngân hàng",
-          "netAssetPercent": 4.98,
+          "netAssetPercent": 6.63,
           "price": 29.9,
           "changeFromPrevious": -0.45,
           "changeFromPreviousPercent": -1.48,
           "isRed": true
         },
         {
-          "stockCode": "ACB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.46,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 5.73,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
-          "stockCode": "CTR",
-          "industry": "Công nghệ và thông tin",
-          "netAssetPercent": 4.28,
-          "price": 56.4,
-          "changeFromPrevious": -0.6,
-          "changeFromPreviousPercent": -1.05,
-          "isRed": true
-        },
-        {
-          "stockCode": "REE",
-          "industry": "Thiết bị điện",
-          "netAssetPercent": 4.27,
-          "price": 44.25,
-          "changeFromPrevious": 0.25,
-          "changeFromPreviousPercent": 0.57,
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 5.71,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
           "isRed": false
         },
         {
-          "stockCode": "VRE",
-          "industry": "Bất động sản",
-          "netAssetPercent": 4.24,
-          "price": 23.4,
-          "changeFromPrevious": -0.7,
-          "changeFromPreviousPercent": -2.9,
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.26,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
+          "isRed": true
+        },
+        {
+          "stockCode": "HDB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.17,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
+          "isRed": true
+        },
+        {
+          "stockCode": "FRT",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 4.75,
+          "price": 149.4,
+          "changeFromPrevious": -1.6,
+          "changeFromPreviousPercent": -1.06,
+          "isRed": true
+        },
+        {
+          "stockCode": "PHR",
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "netAssetPercent": 4.37,
+          "price": 27.25,
+          "changeFromPrevious": -0.55,
+          "changeFromPreviousPercent": -1.98,
+          "isRed": true
+        },
+        {
+          "stockCode": "STB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.33,
+          "price": 69.6,
+          "changeFromPrevious": -1.9,
+          "changeFromPreviousPercent": -2.66,
+          "isRed": true
+        },
+        {
+          "stockCode": "TCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.01,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         }
       ],
       "industries": [
         {
           "industry": "Ngân hàng",
-          "assetPercent": 29.64
+          "assetPercent": 33.33
         },
         {
           "industry": "Bán lẻ",
-          "assetPercent": 8.86
+          "assetPercent": 10.48
         },
         {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 8.51
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 6.72
-        },
-        {
-          "industry": "Bảo hiểm",
-          "assetPercent": 6.15
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "assetPercent": 8.31
         },
         {
           "industry": "Bất động sản",
-          "assetPercent": 5.46
+          "assetPercent": 7.21
         },
         {
-          "industry": "Thiết bị điện",
-          "assetPercent": 4.27
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 5.71
+        },
+        {
+          "industry": "Xây dựng",
+          "assetPercent": 4.93
         },
         {
           "industry": "Tiện ích",
-          "assetPercent": 3.96
+          "assetPercent": 4.31
         },
         {
-          "industry": "Chế biến thủy sản",
-          "assetPercent": 2.82
+          "industry": "Thiết bị điện",
+          "assetPercent": 3.0
         },
         {
-          "industry": "Chứng khoán",
-          "assetPercent": 2.78
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 2.59
-        },
-        {
-          "industry": "Sản xuất Phụ trợ",
-          "assetPercent": 2.25
-        },
-        {
-          "industry": "Dịch vụ viễn thông",
-          "assetPercent": 1.09
+          "industry": "Bán buôn",
+          "assetPercent": 2.46
         },
         {
           "industry": "Khai khoáng",
-          "assetPercent": 0.93
+          "assetPercent": 2.45
+        },
+        {
+          "industry": "Chế biến thủy sản",
+          "assetPercent": 2.14
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 1.58
+        },
+        {
+          "industry": "Sản xuất Hàng gia dụng",
+          "assetPercent": 1.09
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 0.96
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 0.08
         }
       ],
-      "website": "https://wm.vinacapital.com/quy-dau-tu-co-phieu-tiep-can-thi-truong-viet-nam-vesaf",
+      "website": "https://wm.vinacapital.com/quy-dau-tu-co-phieu-hung-thinh-veof",
+      "closedOrderBookAt": "14:40"
+    },
+    {
+      "code": "NTPPF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TRIỂN VỌNG NTP",
+      "shortName": "NTPPF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 9267.86,
+      "navToPrevious": 0.95,
+      "riskLevel": "Trung bình-Cao",
+      "managementFee": 1.75,
+      "totalAssetBillion": 27.9,
+      "rednessIndex": 0.5855,
+      "estimatedNavChange": -0.511,
+      "estimatedNav": 9220.5,
+      "badge": {
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
+      },
+      "performance": {
+        "navTo1Months": -2.38,
+        "navTo3Months": -9.99,
+        "navTo6Months": -12.63,
+        "navTo12Months": -13.15,
+        "navTo24Months": -7.58,
+        "navTo36Months": -5.79,
+        "navTo60Months": null,
+        "navTo7Years": null,
+        "navToEstablish": -7.32,
+        "annualizedReturn36Months": -1.97
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 6 tháng",
+            "months_min": 0,
+            "fee_pct": 1.0
+          },
+          {
+            "label": "6-9 tháng",
+            "months_min": 6,
+            "fee_pct": 0.75
+          },
+          {
+            "label": "9-12 tháng",
+            "months_min": 9,
+            "fee_pct": 0.5
+          },
+          {
+            "label": ">= 12 tháng",
+            "months_min": 12,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.75
+      },
+      "topHoldings": [
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 12.3,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
+          "isRed": true
+        },
+        {
+          "stockCode": "HCM",
+          "industry": "Chứng khoán",
+          "netAssetPercent": 7.6,
+          "price": 22.5,
+          "changeFromPrevious": -0.15,
+          "changeFromPreviousPercent": -0.66,
+          "isRed": true
+        },
+        {
+          "stockCode": "FPT",
+          "industry": "Công nghệ và thông tin",
+          "netAssetPercent": 5.2,
+          "price": 45.65,
+          "changeFromPrevious": 0.55,
+          "changeFromPreviousPercent": 1.22,
+          "isRed": false
+        },
+        {
+          "stockCode": "TCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.9,
+          "price": 20.95,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.18,
+          "isRed": true
+        },
+        {
+          "stockCode": "STB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.8,
+          "price": 69.7,
+          "changeFromPrevious": -1.8,
+          "changeFromPreviousPercent": -2.52,
+          "isRed": true
+        },
+        {
+          "stockCode": "GMD",
+          "industry": "Vận tải - Kho bãi",
+          "netAssetPercent": 4.6,
+          "price": 48.0,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -0.93,
+          "isRed": true
+        },
+        {
+          "stockCode": "MSN",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 4.5,
+          "price": 67.8,
+          "changeFromPrevious": -0.4,
+          "changeFromPreviousPercent": -0.59,
+          "isRed": true
+        },
+        {
+          "stockCode": "CTD",
+          "industry": "Xây dựng",
+          "netAssetPercent": 4.4,
+          "price": 66.9,
+          "changeFromPrevious": -1.1,
+          "changeFromPreviousPercent": -1.62,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 4.4,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 4.3,
+          "price": 67.9,
+          "changeFromPrevious": -0.8,
+          "changeFromPreviousPercent": -1.16,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 22.0
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 7.6
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 5.2
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 4.6
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 4.5
+        },
+        {
+          "industry": "Xây dựng",
+          "assetPercent": 4.4
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 4.4
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 4.3
+        }
+      ],
+      "website": "https://tvfm.com.vn/",
+      "closedOrderBookAt": "14:30"
+    },
+    {
+      "code": "VDEF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU CƠ HỘI TIÊN PHONG VINACAPITAL",
+      "shortName": "VDEF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 10928.64,
+      "navToPrevious": 0.76,
+      "riskLevel": "Trung bình",
+      "managementFee": 1.75,
+      "totalAssetBillion": 383.6,
+      "rednessIndex": 0.5782,
+      "estimatedNavChange": -0.5659,
+      "estimatedNav": 10866.79,
+      "badge": {
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
+      },
+      "performance": {
+        "navTo1Months": -3.52,
+        "navTo3Months": -7.96,
+        "navTo6Months": -10.93,
+        "navTo12Months": -4.95,
+        "navTo24Months": 8.3,
+        "navTo36Months": null,
+        "navTo60Months": null,
+        "navTo7Years": null,
+        "navToEstablish": 9.29,
+        "annualizedReturn36Months": null
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 12 tháng",
+            "months_min": 0,
+            "fee_pct": 2.0
+          },
+          {
+            "label": "12-24 tháng",
+            "months_min": 12,
+            "fee_pct": 1.0
+          },
+          {
+            "label": ">= 24 tháng",
+            "months_min": 24,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.75
+      },
+      "topHoldings": [
+        {
+          "stockCode": "PHR",
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "netAssetPercent": 6.57,
+          "price": 27.25,
+          "changeFromPrevious": -0.55,
+          "changeFromPreviousPercent": -1.98,
+          "isRed": true
+        },
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 6.19,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
+          "isRed": true
+        },
+        {
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.04,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
+          "isRed": true
+        },
+        {
+          "stockCode": "DPR",
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "netAssetPercent": 5.02,
+          "price": 33.5,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -0.74,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 4.92,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "HDB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.9,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
+          "isRed": true
+        },
+        {
+          "stockCode": "STB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.87,
+          "price": 69.6,
+          "changeFromPrevious": -1.9,
+          "changeFromPreviousPercent": -2.66,
+          "isRed": true
+        },
+        {
+          "stockCode": "PVI",
+          "industry": "Bảo hiểm",
+          "netAssetPercent": 4.77,
+          "price": 60.0,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -0.5,
+          "isRed": true
+        },
+        {
+          "stockCode": "BVH",
+          "industry": "Bảo hiểm",
+          "netAssetPercent": 4.71,
+          "price": 56.8,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -0.53,
+          "isRed": true
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.69,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 29.89
+        },
+        {
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "assetPercent": 11.59
+        },
+        {
+          "industry": "Bảo hiểm",
+          "assetPercent": 9.48
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 6.81
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 6.4
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 6.23
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 4.92
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 4.67
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 4.47
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 3.77
+        },
+        {
+          "industry": "Chế biến thủy sản",
+          "assetPercent": 2.98
+        },
+        {
+          "industry": "Sản xuất Phụ trợ",
+          "assetPercent": 1.04
+        }
+      ],
+      "website": "https://mio.vinacapital.com/",
       "closedOrderBookAt": "14:40"
     },
     {
@@ -1874,9 +2060,9 @@
       "riskLevel": "Cao",
       "managementFee": 1.9,
       "totalAssetBillion": 842.4,
-      "rednessIndex": 0.554,
-      "estimatedNavChange": -0.3422,
-      "estimatedNav": 12308.54,
+      "rednessIndex": 0.5437,
+      "estimatedNavChange": -0.3363,
+      "estimatedNav": 12309.26,
       "badge": {
         "emoji": "🟡",
         "label": "Đỏ nhẹ",
@@ -1934,72 +2120,72 @@
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 6.05,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "DGW",
           "industry": "Bán buôn",
           "netAssetPercent": 5.89,
-          "price": 36.8,
-          "changeFromPrevious": -0.85,
-          "changeFromPreviousPercent": -2.26,
+          "price": 36.7,
+          "changeFromPrevious": -0.95,
+          "changeFromPreviousPercent": -2.52,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 5.42,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "BWE",
           "industry": "Tiện ích",
           "netAssetPercent": 5.29,
-          "price": 42.5,
-          "changeFromPrevious": 1.4,
-          "changeFromPreviousPercent": 3.41,
+          "price": 42.15,
+          "changeFromPrevious": 1.05,
+          "changeFromPreviousPercent": 2.55,
           "isRed": false
         },
         {
           "stockCode": "CTD",
           "industry": "Xây dựng",
           "netAssetPercent": 5.07,
-          "price": 67.0,
-          "changeFromPrevious": -1.0,
-          "changeFromPreviousPercent": -1.47,
+          "price": 66.9,
+          "changeFromPrevious": -1.1,
+          "changeFromPreviousPercent": -1.62,
           "isRed": true
         },
         {
           "stockCode": "FPT",
           "industry": "Công nghệ và thông tin",
           "netAssetPercent": 4.68,
-          "price": 45.4,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.67,
+          "price": 45.8,
+          "changeFromPrevious": 0.7,
+          "changeFromPreviousPercent": 1.55,
           "isRed": false
         },
         {
           "stockCode": "BVH",
           "industry": "Bảo hiểm",
           "netAssetPercent": 4.56,
-          "price": 56.5,
-          "changeFromPrevious": -0.6,
-          "changeFromPreviousPercent": -1.05,
+          "price": 56.8,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -0.53,
           "isRed": true
         },
         {
           "stockCode": "PVS",
           "industry": "Khai khoáng",
           "netAssetPercent": 3.69,
-          "price": 27.3,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.37,
+          "price": 27.2,
+          "changeFromPrevious": -0.2,
+          "changeFromPreviousPercent": -0.73,
           "isRed": true
         },
         {
@@ -2090,603 +2276,6 @@
       "closedOrderBookAt": "14:00"
     },
     {
-      "code": "VEOF",
-      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU DOANH NGHIỆP HÀNG ĐẦU VINACAPITAL",
-      "shortName": "VEOF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 31021.36,
-      "navToPrevious": 0.77,
-      "riskLevel": "Trung bình-Cao",
-      "managementFee": 1.75,
-      "totalAssetBillion": 1545.5,
-      "rednessIndex": 0.5415,
-      "estimatedNavChange": -0.5273,
-      "estimatedNav": 30857.78,
-      "badge": {
-        "emoji": "🟡",
-        "label": "Đỏ nhẹ",
-        "color": "yellow"
-      },
-      "performance": {
-        "navTo1Months": -3.18,
-        "navTo3Months": -6.54,
-        "navTo6Months": -10.54,
-        "navTo12Months": -11.12,
-        "navTo24Months": 2.19,
-        "navTo36Months": 28.11,
-        "navTo60Months": 16.01,
-        "navTo7Years": 107.32,
-        "navToEstablish": 210.21,
-        "annualizedReturn36Months": 8.61
-      },
-      "fees": {
-        "buyPct": 0.0,
-        "sell": [
-          {
-            "label": "< 12 tháng",
-            "months_min": 0,
-            "fee_pct": 2.0
-          },
-          {
-            "label": "12-24 tháng",
-            "months_min": 12,
-            "fee_pct": 1.0
-          },
-          {
-            "label": ">= 24 tháng",
-            "months_min": 24,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.75
-      },
-      "topHoldings": [
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 7.93,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        },
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 6.63,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 5.73,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 5.71,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "VCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.26,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
-          "isRed": true
-        },
-        {
-          "stockCode": "HDB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.17,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
-          "isRed": true
-        },
-        {
-          "stockCode": "FRT",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 4.75,
-          "price": 149.3,
-          "changeFromPrevious": -1.7,
-          "changeFromPreviousPercent": -1.13,
-          "isRed": true
-        },
-        {
-          "stockCode": "PHR",
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 4.37,
-          "price": 27.65,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.54,
-          "isRed": true
-        },
-        {
-          "stockCode": "STB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.33,
-          "price": 69.9,
-          "changeFromPrevious": -1.6,
-          "changeFromPreviousPercent": -2.24,
-          "isRed": true
-        },
-        {
-          "stockCode": "TCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.01,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 33.33
-        },
-        {
-          "industry": "Bán lẻ",
-          "assetPercent": 10.48
-        },
-        {
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "assetPercent": 8.31
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 7.21
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 5.71
-        },
-        {
-          "industry": "Xây dựng",
-          "assetPercent": 4.93
-        },
-        {
-          "industry": "Tiện ích",
-          "assetPercent": 4.31
-        },
-        {
-          "industry": "Thiết bị điện",
-          "assetPercent": 3.0
-        },
-        {
-          "industry": "Bán buôn",
-          "assetPercent": 2.46
-        },
-        {
-          "industry": "Khai khoáng",
-          "assetPercent": 2.45
-        },
-        {
-          "industry": "Chế biến thủy sản",
-          "assetPercent": 2.14
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 1.58
-        },
-        {
-          "industry": "Sản xuất Hàng gia dụng",
-          "assetPercent": 1.09
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 0.96
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 0.08
-        }
-      ],
-      "website": "https://wm.vinacapital.com/quy-dau-tu-co-phieu-hung-thinh-veof",
-      "closedOrderBookAt": "14:40"
-    },
-    {
-      "code": "RVPIF",
-      "name": "QUỸ ĐẦU TƯ THỊNH VƯỢNG RỒNG VIỆT",
-      "shortName": "RVPIF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 9058.62,
-      "navToPrevious": 0.37,
-      "riskLevel": "Cao",
-      "managementFee": 1.5,
-      "totalAssetBillion": 62.2,
-      "rednessIndex": 0.5379,
-      "estimatedNavChange": -0.5257,
-      "estimatedNav": 9011.0,
-      "badge": {
-        "emoji": "🟡",
-        "label": "Đỏ nhẹ",
-        "color": "yellow"
-      },
-      "performance": {
-        "navTo1Months": -4.45,
-        "navTo3Months": -10.61,
-        "navTo6Months": -16.06,
-        "navTo12Months": -18.64,
-        "navTo24Months": null,
-        "navTo36Months": null,
-        "navTo60Months": null,
-        "navTo7Years": null,
-        "navToEstablish": -9.41,
-        "annualizedReturn36Months": null
-      },
-      "fees": {
-        "buyPct": 0.0,
-        "sell": [
-          {
-            "label": "< 12 tháng",
-            "months_min": 0,
-            "fee_pct": 0.5
-          },
-          {
-            "label": "12-24 tháng",
-            "months_min": 12,
-            "fee_pct": 0.3
-          },
-          {
-            "label": ">= 24 tháng",
-            "months_min": 24,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.5
-      },
-      "topHoldings": [
-        {
-          "stockCode": "ACB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 6.38,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
-          "isRed": true
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 5.92,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.87,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
-        },
-        {
-          "stockCode": "VCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.4,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
-          "isRed": true
-        },
-        {
-          "stockCode": "KBC",
-          "industry": "Bất động sản",
-          "netAssetPercent": 4.99,
-          "price": 25.9,
-          "changeFromPrevious": -0.3,
-          "changeFromPreviousPercent": -1.15,
-          "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 4.88,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "MSN",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 4.48,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
-          "isRed": true
-        },
-        {
-          "stockCode": "KDH",
-          "industry": "Bất động sản",
-          "netAssetPercent": 4.4,
-          "price": 13.5,
-          "changeFromPrevious": -0.3,
-          "changeFromPreviousPercent": -2.17,
-          "isRed": true
-        },
-        {
-          "stockCode": "GEL",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 3.47,
-          "price": 24.15,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.02,
-          "isRed": true
-        },
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 3.09,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 26.7
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 12.33
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 11.16
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 7.21
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 5.92
-        },
-        {
-          "industry": "Bán lẻ",
-          "assetPercent": 5.92
-        },
-        {
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "assetPercent": 2.68
-        },
-        {
-          "industry": "Thiết bị điện",
-          "assetPercent": 2.47
-        },
-        {
-          "industry": "Tiện ích",
-          "assetPercent": 2.32
-        },
-        {
-          "industry": "Chứng khoán",
-          "assetPercent": 2.22
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 1.9
-        },
-        {
-          "industry": "Bán buôn",
-          "assetPercent": 1.09
-        },
-        {
-          "industry": "Chế biến thủy sản",
-          "assetPercent": 0.77
-        },
-        {
-          "industry": "Khai khoáng",
-          "assetPercent": 0.59
-        }
-      ],
-      "website": "https://vdam.com.vn/",
-      "closedOrderBookAt": "14:30"
-    },
-    {
-      "code": "NTPPF",
-      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TRIỂN VỌNG NTP",
-      "shortName": "NTPPF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 9267.86,
-      "navToPrevious": 0.95,
-      "riskLevel": "Trung bình-Cao",
-      "managementFee": 1.75,
-      "totalAssetBillion": 27.9,
-      "rednessIndex": 0.5139,
-      "estimatedNavChange": -0.4681,
-      "estimatedNav": 9224.48,
-      "badge": {
-        "emoji": "🟡",
-        "label": "Đỏ nhẹ",
-        "color": "yellow"
-      },
-      "performance": {
-        "navTo1Months": -2.38,
-        "navTo3Months": -9.99,
-        "navTo6Months": -12.63,
-        "navTo12Months": -13.15,
-        "navTo24Months": -7.58,
-        "navTo36Months": -5.79,
-        "navTo60Months": null,
-        "navTo7Years": null,
-        "navToEstablish": -7.32,
-        "annualizedReturn36Months": -1.97
-      },
-      "fees": {
-        "buyPct": 0.0,
-        "sell": [
-          {
-            "label": "< 6 tháng",
-            "months_min": 0,
-            "fee_pct": 1.0
-          },
-          {
-            "label": "6-9 tháng",
-            "months_min": 6,
-            "fee_pct": 0.75
-          },
-          {
-            "label": "9-12 tháng",
-            "months_min": 9,
-            "fee_pct": 0.5
-          },
-          {
-            "label": ">= 12 tháng",
-            "months_min": 12,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.75
-      },
-      "topHoldings": [
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 12.3,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        },
-        {
-          "stockCode": "HCM",
-          "industry": "Chứng khoán",
-          "netAssetPercent": 7.6,
-          "price": 22.55,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.44,
-          "isRed": true
-        },
-        {
-          "stockCode": "FPT",
-          "industry": "Công nghệ và thông tin",
-          "netAssetPercent": 5.2,
-          "price": 45.4,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.67,
-          "isRed": false
-        },
-        {
-          "stockCode": "TCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.9,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "STB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.8,
-          "price": 69.9,
-          "changeFromPrevious": -1.6,
-          "changeFromPreviousPercent": -2.24,
-          "isRed": true
-        },
-        {
-          "stockCode": "GMD",
-          "industry": "Vận tải - Kho bãi",
-          "netAssetPercent": 4.6,
-          "price": 48.0,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -0.93,
-          "isRed": true
-        },
-        {
-          "stockCode": "MSN",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 4.5,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
-          "isRed": true
-        },
-        {
-          "stockCode": "CTD",
-          "industry": "Xây dựng",
-          "netAssetPercent": 4.4,
-          "price": 67.0,
-          "changeFromPrevious": -1.0,
-          "changeFromPreviousPercent": -1.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 4.4,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 4.3,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 22.0
-        },
-        {
-          "industry": "Chứng khoán",
-          "assetPercent": 7.6
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 5.2
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 4.6
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 4.5
-        },
-        {
-          "industry": "Xây dựng",
-          "assetPercent": 4.4
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 4.4
-        },
-        {
-          "industry": "Bán lẻ",
-          "assetPercent": 4.3
-        }
-      ],
-      "website": "https://tvfm.com.vn/",
-      "closedOrderBookAt": "14:30"
-    },
-    {
       "code": "VMEEF",
       "name": "QUỸ ĐẦU TƯ CỔ PHIẾU KINH TẾ HIỆN ĐẠI VINACAPITAL",
       "shortName": "VMEEF",
@@ -2696,13 +2285,13 @@
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.75,
       "totalAssetBillion": 1997.5,
-      "rednessIndex": 0.4981,
-      "estimatedNavChange": -0.4543,
-      "estimatedNav": 14348.13,
+      "rednessIndex": 0.5431,
+      "estimatedNavChange": -0.4993,
+      "estimatedNav": 14341.64,
       "badge": {
-        "emoji": "🟢",
-        "label": "Xanh – Thị trường tốt",
-        "color": "green"
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
       },
       "performance": {
         "navTo1Months": -3.56,
@@ -2751,9 +2340,9 @@
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 7.53,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
@@ -2778,36 +2367,36 @@
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.73,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.64,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 4.62,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.08,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -2823,9 +2412,9 @@
           "stockCode": "NLG",
           "industry": "Bất động sản",
           "netAssetPercent": 3.61,
-          "price": 20.6,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -2.14,
+          "price": 20.5,
+          "changeFromPrevious": -0.55,
+          "changeFromPreviousPercent": -2.61,
           "isRed": true
         }
       ],
@@ -2895,47 +2484,251 @@
       "closedOrderBookAt": "14:40"
     },
     {
-      "code": "VDEF",
-      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU CƠ HỘI TIÊN PHONG VINACAPITAL",
-      "shortName": "VDEF",
+      "code": "MAGEF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TĂNG TRƯỞNG MIRAE ASSET VIỆT NAM",
+      "shortName": "MAGEF",
       "fundType": "Quỹ cổ phiếu",
-      "nav": 10928.64,
-      "navToPrevious": 0.76,
-      "riskLevel": "Trung bình",
+      "nav": 19793.17,
+      "navToPrevious": 1.37,
+      "riskLevel": "Cao",
       "managementFee": 1.75,
-      "totalAssetBillion": 383.6,
-      "rednessIndex": 0.4659,
-      "estimatedNavChange": -0.4536,
-      "estimatedNav": 10879.07,
+      "totalAssetBillion": 563.2,
+      "rednessIndex": 0.5381,
+      "estimatedNavChange": -0.4902,
+      "estimatedNav": 19696.14,
       "badge": {
-        "emoji": "🟢",
-        "label": "Xanh – Thị trường tốt",
-        "color": "green"
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
       },
       "performance": {
-        "navTo1Months": -3.52,
-        "navTo3Months": -7.96,
-        "navTo6Months": -10.93,
-        "navTo12Months": -4.95,
-        "navTo24Months": 8.3,
-        "navTo36Months": null,
-        "navTo60Months": null,
-        "navTo7Years": null,
-        "navToEstablish": 9.29,
-        "annualizedReturn36Months": null
+        "navTo1Months": -3.83,
+        "navTo3Months": -8.02,
+        "navTo6Months": -8.63,
+        "navTo12Months": -7.56,
+        "navTo24Months": 18.63,
+        "navTo36Months": 48.24,
+        "navTo60Months": 23.3,
+        "navTo7Years": 102.24,
+        "navToEstablish": 97.93,
+        "annualizedReturn36Months": 14.02
+      },
+      "fees": {
+        "buyPct": 0.75,
+        "sell": [
+          {
+            "label": "< 12 tháng",
+            "months_min": 0,
+            "fee_pct": 1.25
+          },
+          {
+            "label": ">= 12 tháng",
+            "months_min": 12,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.75
+      },
+      "topHoldings": [
+        {
+          "stockCode": "VIC",
+          "industry": "Bất động sản",
+          "netAssetPercent": 11.89,
+          "price": 233.7,
+          "changeFromPrevious": -4.0,
+          "changeFromPreviousPercent": -1.68,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 10.1,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.12,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
+          "isRed": true
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.87,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 4.76,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
+          "isRed": true
+        },
+        {
+          "stockCode": "TCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.74,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
+          "isRed": true
+        },
+        {
+          "stockCode": "VPB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.53,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
+          "isRed": false
+        },
+        {
+          "stockCode": "VEA",
+          "industry": "Sản xuất Thiết bị, máy móc",
+          "netAssetPercent": 4.38,
+          "price": 31.2,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -0.95,
+          "isRed": true
+        },
+        {
+          "stockCode": "MSN",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 4.34,
+          "price": 67.7,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -0.73,
+          "isRed": true
+        },
+        {
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.0,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 30.78
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 19.37
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 10.1
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 6.85
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 4.76
+        },
+        {
+          "industry": "Sản xuất Thiết bị, máy móc",
+          "assetPercent": 4.38
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 3.03
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 1.88
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 1.86
+        },
+        {
+          "industry": "Bán buôn",
+          "assetPercent": 1.8
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 1.68
+        },
+        {
+          "industry": "Khác",
+          "assetPercent": 1.13
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 0.82
+        },
+        {
+          "industry": "Bảo hiểm",
+          "assetPercent": 0.49
+        }
+      ],
+      "website": "http://fundmanagement-miraeasset.com.vn/pages/thong-tin-chung",
+      "closedOrderBookAt": "11:00"
+    },
+    {
+      "code": "SSISCA",
+      "name": "QUỸ ĐẦU TƯ LỢI THẾ CẠNH TRANH BỀN VỮNG SSI",
+      "shortName": "SSISCA",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 39557.22,
+      "navToPrevious": 0.75,
+      "riskLevel": "Trung bình",
+      "managementFee": 1.75,
+      "totalAssetBillion": 1245.2,
+      "rednessIndex": 0.5228,
+      "estimatedNavChange": -0.5014,
+      "estimatedNav": 39358.88,
+      "badge": {
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
+      },
+      "performance": {
+        "navTo1Months": -2.44,
+        "navTo3Months": -7.05,
+        "navTo6Months": -10.08,
+        "navTo12Months": -11.28,
+        "navTo24Months": -0.4,
+        "navTo36Months": 35.51,
+        "navTo60Months": 22.29,
+        "navTo7Years": 115.16,
+        "navToEstablish": 295.57,
+        "annualizedReturn36Months": 10.66
       },
       "fees": {
         "buyPct": 0.0,
         "sell": [
           {
-            "label": "< 12 tháng",
+            "label": "< 6 tháng",
             "months_min": 0,
+            "fee_pct": 2.5
+          },
+          {
+            "label": "6-12 tháng",
+            "months_min": 6,
             "fee_pct": 2.0
           },
           {
             "label": "12-24 tháng",
             "months_min": 12,
-            "fee_pct": 1.0
+            "fee_pct": 1.5
           },
           {
             "label": ">= 24 tháng",
@@ -2947,18 +2740,36 @@
       },
       "topHoldings": [
         {
-          "stockCode": "PHR",
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 6.57,
-          "price": 27.65,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.54,
+          "stockCode": "HDB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 7.58,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
+          "isRed": true
+        },
+        {
+          "stockCode": "TCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 7.31,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
+          "isRed": true
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 6.96,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "MBB",
           "industry": "Ngân hàng",
-          "netAssetPercent": 6.19,
+          "netAssetPercent": 4.69,
           "price": 18.3,
           "changeFromPrevious": -0.25,
           "changeFromPreviousPercent": -1.35,
@@ -2967,127 +2778,109 @@
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
-          "netAssetPercent": 5.04,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "netAssetPercent": 4.44,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
-          "stockCode": "DPR",
+          "stockCode": "TCX",
+          "industry": "Chứng khoán",
+          "netAssetPercent": 3.99,
+          "price": 27.35,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.37,
+          "isRed": false
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 3.46,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        },
+        {
+          "stockCode": "CTD",
+          "industry": "Xây dựng",
+          "netAssetPercent": 3.26,
+          "price": 66.9,
+          "changeFromPrevious": -1.1,
+          "changeFromPreviousPercent": -1.62,
+          "isRed": true
+        },
+        {
+          "stockCode": "PHR",
           "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 5.02,
-          "price": 33.6,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.44,
+          "netAssetPercent": 3.24,
+          "price": 27.25,
+          "changeFromPrevious": -0.55,
+          "changeFromPreviousPercent": -1.98,
           "isRed": true
         },
         {
           "stockCode": "HPG",
           "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 4.92,
+          "netAssetPercent": 2.66,
           "price": 20.1,
           "changeFromPrevious": 0.05,
           "changeFromPreviousPercent": 0.25,
           "isRed": false
-        },
-        {
-          "stockCode": "HDB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.9,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
-          "isRed": true
-        },
-        {
-          "stockCode": "STB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.87,
-          "price": 69.9,
-          "changeFromPrevious": -1.6,
-          "changeFromPreviousPercent": -2.24,
-          "isRed": true
-        },
-        {
-          "stockCode": "PVI",
-          "industry": "Bảo hiểm",
-          "netAssetPercent": 4.77,
-          "price": 60.0,
-          "changeFromPrevious": -0.3,
-          "changeFromPreviousPercent": -0.5,
-          "isRed": true
-        },
-        {
-          "stockCode": "BVH",
-          "industry": "Bảo hiểm",
-          "netAssetPercent": 4.71,
-          "price": 56.5,
-          "changeFromPrevious": -0.6,
-          "changeFromPreviousPercent": -1.05,
-          "isRed": true
-        },
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.69,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
         }
       ],
       "industries": [
         {
           "industry": "Ngân hàng",
-          "assetPercent": 29.89
-        },
-        {
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "assetPercent": 11.59
-        },
-        {
-          "industry": "Bảo hiểm",
-          "assetPercent": 9.48
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 6.81
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 6.4
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 6.23
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 4.92
-        },
-        {
-          "industry": "Thiết bị điện",
-          "assetPercent": 4.67
+          "assetPercent": 30.62
         },
         {
           "industry": "Bán lẻ",
-          "assetPercent": 4.47
+          "assetPercent": 6.96
         },
         {
-          "industry": "Tiện ích",
-          "assetPercent": 3.77
+          "industry": "Chứng khoán",
+          "assetPercent": 3.99
         },
         {
-          "industry": "Chế biến thủy sản",
-          "assetPercent": 2.98
+          "industry": "Bất động sản",
+          "assetPercent": 3.29
         },
         {
-          "industry": "Sản xuất Phụ trợ",
-          "assetPercent": 1.04
+          "industry": "Xây dựng",
+          "assetPercent": 3.26
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 3.25
+        },
+        {
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "assetPercent": 3.24
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 2.66
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 2.41
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 2.37
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 1.58
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 0.27
         }
       ],
-      "website": "https://mio.vinacapital.com/",
+      "website": "https://www.ssi.com.vn/ssiam/hieu-qua-dau-tu-cua-quy-ssi-sca",
       "closedOrderBookAt": "14:40"
     },
     {
@@ -3100,13 +2893,13 @@
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.93,
       "totalAssetBillion": 832.1,
-      "rednessIndex": 0.4595,
-      "estimatedNavChange": -0.4397,
-      "estimatedNav": 23415.14,
+      "rednessIndex": 0.5106,
+      "estimatedNavChange": -0.4792,
+      "estimatedNav": 23405.85,
       "badge": {
-        "emoji": "🟢",
-        "label": "Xanh – Thị trường tốt",
-        "color": "green"
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
       },
       "performance": {
         "navTo1Months": -2.15,
@@ -3146,45 +2939,45 @@
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 5.82,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.79,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "BID",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.63,
-          "price": 29.85,
-          "changeFromPrevious": -0.05,
-          "changeFromPreviousPercent": -0.17,
+          "price": 29.8,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.33,
           "isRed": true
         },
         {
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.62,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         },
         {
           "stockCode": "VHM",
           "industry": "Bất động sản",
           "netAssetPercent": 4.09,
-          "price": 55.8,
-          "changeFromPrevious": -3.2,
-          "changeFromPreviousPercent": -5.42,
+          "price": 55.9,
+          "changeFromPrevious": -3.1,
+          "changeFromPreviousPercent": -5.25,
           "isRed": true
         },
         {
@@ -3209,9 +3002,9 @@
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.25,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
@@ -3227,9 +3020,9 @@
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 2.94,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         }
       ],
@@ -3319,223 +3112,6 @@
       "closedOrderBookAt": "14:30"
     },
     {
-      "code": "VCBF-BCF",
-      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU HÀNG ĐẦU VCBF",
-      "shortName": "VCBF-BCF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 37931.93,
-      "navToPrevious": 0.7,
-      "riskLevel": "Cao",
-      "managementFee": 1.9,
-      "totalAssetBillion": 1578.0,
-      "rednessIndex": 0.4579,
-      "estimatedNavChange": -0.4025,
-      "estimatedNav": 37779.25,
-      "badge": {
-        "emoji": "🟢",
-        "label": "Xanh – Thị trường tốt",
-        "color": "green"
-      },
-      "performance": {
-        "navTo1Months": -4.26,
-        "navTo3Months": -11.28,
-        "navTo6Months": -13.16,
-        "navTo12Months": -10.93,
-        "navTo24Months": 10.11,
-        "navTo36Months": 40.21,
-        "navTo60Months": 27.36,
-        "navTo7Years": 106.04,
-        "navToEstablish": 279.32,
-        "annualizedReturn36Months": 11.92
-      },
-      "fees": {
-        "buyPct": 0.0,
-        "sell": [
-          {
-            "label": "< 1 tháng",
-            "months_min": 0,
-            "fee_pct": 3.0
-          },
-          {
-            "label": "1-12 tháng",
-            "months_min": 1,
-            "fee_pct": 2.0
-          },
-          {
-            "label": "12-24 tháng",
-            "months_min": 12,
-            "fee_pct": 0.5
-          },
-          {
-            "label": ">= 24 tháng",
-            "months_min": 24,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.9
-      },
-      "topHoldings": [
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 9.71,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 6.33,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "MSN",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 6.21,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
-          "isRed": true
-        },
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.79,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 5.79,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "FPT",
-          "industry": "Công nghệ và thông tin",
-          "netAssetPercent": 4.62,
-          "price": 45.4,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.67,
-          "isRed": false
-        },
-        {
-          "stockCode": "TCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.42,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "ACB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.22,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
-          "isRed": true
-        },
-        {
-          "stockCode": "VPB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 3.97,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "BVH",
-          "industry": "Bảo hiểm",
-          "netAssetPercent": 3.59,
-          "price": 56.5,
-          "changeFromPrevious": -0.6,
-          "changeFromPreviousPercent": -1.05,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 35.04
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 10.23
-        },
-        {
-          "industry": "Bán lẻ",
-          "assetPercent": 6.94
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 6.22
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 6.12
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 5.79
-        },
-        {
-          "industry": "Tiện ích",
-          "assetPercent": 5.66
-        },
-        {
-          "industry": "Bảo hiểm",
-          "assetPercent": 3.59
-        },
-        {
-          "industry": "Chứng khoán",
-          "assetPercent": 3.49
-        },
-        {
-          "industry": "Sản xuất Phụ trợ",
-          "assetPercent": 2.86
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 2.45
-        },
-        {
-          "industry": "Xây dựng",
-          "assetPercent": 2.33
-        },
-        {
-          "industry": "Bán buôn",
-          "assetPercent": 2.12
-        },
-        {
-          "industry": "Khai khoáng",
-          "assetPercent": 2.04
-        },
-        {
-          "industry": "Chế biến thủy sản",
-          "assetPercent": 1.51
-        },
-        {
-          "industry": "Thiết bị điện",
-          "assetPercent": 0.84
-        }
-      ],
-      "website": "https://www.vcbf.com/quy-mo/cac-quy-mo/quy-dau-tu-co-phieu-hang-dau-vcbf/",
-      "closedOrderBookAt": "14:00"
-    },
-    {
       "code": "MBVF",
       "name": "QUỸ ĐẦU TƯ GIÁ TRỊ MB CAPITAL",
       "shortName": "MBVF",
@@ -3545,13 +3121,13 @@
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.5,
       "totalAssetBillion": 253.5,
-      "rednessIndex": 0.4268,
-      "estimatedNavChange": -0.3775,
-      "estimatedNav": 25795.25,
+      "rednessIndex": 0.5071,
+      "estimatedNavChange": -0.4513,
+      "estimatedNav": 25776.14,
       "badge": {
-        "emoji": "🟢",
-        "label": "Xanh – Thị trường tốt",
-        "color": "green"
+        "emoji": "🟡",
+        "label": "Đỏ nhẹ",
+        "color": "yellow"
       },
       "performance": {
         "navTo1Months": -2.69,
@@ -3591,18 +3167,18 @@
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 12.21,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 10.63,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -3663,18 +3239,18 @@
           "stockCode": "DPR",
           "industry": "Sản xuất Nhựa - Hóa chất",
           "netAssetPercent": 3.28,
-          "price": 33.6,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.44,
+          "price": 33.5,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -0.74,
           "isRed": true
         },
         {
           "stockCode": "QNS",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 3.1,
-          "price": 48.2,
-          "changeFromPrevious": 0.0,
-          "changeFromPreviousPercent": 0.0,
+          "price": 48.3,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.21,
           "isRed": false
         }
       ],
@@ -3749,9 +3325,9 @@
       "riskLevel": "Trung bình",
       "managementFee": 1.5,
       "totalAssetBillion": 51.9,
-      "rednessIndex": 0.4223,
-      "estimatedNavChange": -0.4194,
-      "estimatedNav": 10021.33,
+      "rednessIndex": 0.4883,
+      "estimatedNavChange": -0.4863,
+      "estimatedNav": 10014.6,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -3804,54 +3380,54 @@
           "stockCode": "HSG",
           "industry": "Vật liệu xây dựng",
           "netAssetPercent": 8.33,
-          "price": 9.98,
-          "changeFromPrevious": -0.02,
-          "changeFromPreviousPercent": -0.2,
+          "price": 9.97,
+          "changeFromPrevious": -0.03,
+          "changeFromPreviousPercent": -0.3,
           "isRed": true
         },
         {
           "stockCode": "DIG",
           "industry": "Bất động sản",
           "netAssetPercent": 7.33,
-          "price": 9.41,
-          "changeFromPrevious": -0.14,
-          "changeFromPreviousPercent": -1.47,
+          "price": 9.39,
+          "changeFromPrevious": -0.16,
+          "changeFromPreviousPercent": -1.68,
           "isRed": true
         },
         {
           "stockCode": "POW",
           "industry": "Tiện ích",
           "netAssetPercent": 7.03,
-          "price": 12.9,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.77,
+          "price": 12.85,
+          "changeFromPrevious": -0.15,
+          "changeFromPreviousPercent": -1.15,
           "isRed": true
         },
         {
           "stockCode": "VIX",
           "industry": "Chứng khoán",
           "netAssetPercent": 6.91,
-          "price": 11.85,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.84,
+          "price": 11.8,
+          "changeFromPrevious": -0.15,
+          "changeFromPreviousPercent": -1.26,
           "isRed": true
         },
         {
           "stockCode": "VSC",
           "industry": "Vận tải - Kho bãi",
           "netAssetPercent": 3.29,
-          "price": 12.05,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.82,
+          "price": 12.1,
+          "changeFromPrevious": -0.05,
+          "changeFromPreviousPercent": -0.41,
           "isRed": true
         },
         {
           "stockCode": "TCX",
           "industry": "Chứng khoán",
           "netAssetPercent": 0.53,
-          "price": 27.4,
-          "changeFromPrevious": 0.15,
-          "changeFromPreviousPercent": 0.55,
+          "price": 27.35,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.37,
           "isRed": false
         },
         {
@@ -3898,6 +3474,614 @@
       "closedOrderBookAt": "14:45"
     },
     {
+      "code": "RVPIF",
+      "name": "QUỸ ĐẦU TƯ THỊNH VƯỢNG RỒNG VIỆT",
+      "shortName": "RVPIF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 9058.62,
+      "navToPrevious": 0.37,
+      "riskLevel": "Cao",
+      "managementFee": 1.5,
+      "totalAssetBillion": 62.2,
+      "rednessIndex": 0.4873,
+      "estimatedNavChange": -0.4751,
+      "estimatedNav": 9015.58,
+      "badge": {
+        "emoji": "🟢",
+        "label": "Xanh – Thị trường tốt",
+        "color": "green"
+      },
+      "performance": {
+        "navTo1Months": -4.45,
+        "navTo3Months": -10.61,
+        "navTo6Months": -16.06,
+        "navTo12Months": -18.64,
+        "navTo24Months": null,
+        "navTo36Months": null,
+        "navTo60Months": null,
+        "navTo7Years": null,
+        "navToEstablish": -9.41,
+        "annualizedReturn36Months": null
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 12 tháng",
+            "months_min": 0,
+            "fee_pct": 0.5
+          },
+          {
+            "label": "12-24 tháng",
+            "months_min": 12,
+            "fee_pct": 0.3
+          },
+          {
+            "label": ">= 24 tháng",
+            "months_min": 24,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.5
+      },
+      "topHoldings": [
+        {
+          "stockCode": "ACB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 6.38,
+          "price": 20.1,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.23,
+          "isRed": true
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 5.92,
+          "price": 67.9,
+          "changeFromPrevious": -0.8,
+          "changeFromPreviousPercent": -1.16,
+          "isRed": true
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.87,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        },
+        {
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.4,
+          "price": 49.45,
+          "changeFromPrevious": -0.05,
+          "changeFromPreviousPercent": -0.1,
+          "isRed": true
+        },
+        {
+          "stockCode": "KBC",
+          "industry": "Bất động sản",
+          "netAssetPercent": 4.99,
+          "price": 25.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.15,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 4.88,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "MSN",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 4.48,
+          "price": 67.8,
+          "changeFromPrevious": -0.4,
+          "changeFromPreviousPercent": -0.59,
+          "isRed": true
+        },
+        {
+          "stockCode": "KDH",
+          "industry": "Bất động sản",
+          "netAssetPercent": 4.4,
+          "price": 13.55,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.81,
+          "isRed": true
+        },
+        {
+          "stockCode": "GEL",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 3.47,
+          "price": 24.1,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.23,
+          "isRed": true
+        },
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 3.09,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 26.7
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 12.33
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 11.16
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 7.21
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 5.92
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 5.92
+        },
+        {
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "assetPercent": 2.68
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 2.47
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 2.32
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 2.22
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 1.9
+        },
+        {
+          "industry": "Bán buôn",
+          "assetPercent": 1.09
+        },
+        {
+          "industry": "Chế biến thủy sản",
+          "assetPercent": 0.77
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 0.59
+        }
+      ],
+      "website": "https://vdam.com.vn/",
+      "closedOrderBookAt": "14:30"
+    },
+    {
+      "code": "VCBF-BCF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU HÀNG ĐẦU VCBF",
+      "shortName": "VCBF-BCF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 37931.93,
+      "navToPrevious": 0.7,
+      "riskLevel": "Cao",
+      "managementFee": 1.9,
+      "totalAssetBillion": 1578.0,
+      "rednessIndex": 0.4705,
+      "estimatedNavChange": -0.3646,
+      "estimatedNav": 37793.63,
+      "badge": {
+        "emoji": "🟢",
+        "label": "Xanh – Thị trường tốt",
+        "color": "green"
+      },
+      "performance": {
+        "navTo1Months": -4.26,
+        "navTo3Months": -11.28,
+        "navTo6Months": -13.16,
+        "navTo12Months": -10.93,
+        "navTo24Months": 10.11,
+        "navTo36Months": 40.21,
+        "navTo60Months": 27.36,
+        "navTo7Years": 106.04,
+        "navToEstablish": 279.32,
+        "annualizedReturn36Months": 11.92
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 1 tháng",
+            "months_min": 0,
+            "fee_pct": 3.0
+          },
+          {
+            "label": "1-12 tháng",
+            "months_min": 1,
+            "fee_pct": 2.0
+          },
+          {
+            "label": "12-24 tháng",
+            "months_min": 12,
+            "fee_pct": 0.5
+          },
+          {
+            "label": ">= 24 tháng",
+            "months_min": 24,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.9
+      },
+      "topHoldings": [
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 9.71,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
+          "isRed": true
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 6.33,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
+          "isRed": true
+        },
+        {
+          "stockCode": "MSN",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 6.21,
+          "price": 67.7,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -0.73,
+          "isRed": true
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.79,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 5.79,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "FPT",
+          "industry": "Công nghệ và thông tin",
+          "netAssetPercent": 4.62,
+          "price": 45.8,
+          "changeFromPrevious": 0.7,
+          "changeFromPreviousPercent": 1.55,
+          "isRed": false
+        },
+        {
+          "stockCode": "TCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.42,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
+          "isRed": true
+        },
+        {
+          "stockCode": "ACB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.22,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
+          "isRed": true
+        },
+        {
+          "stockCode": "VPB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 3.97,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
+          "isRed": false
+        },
+        {
+          "stockCode": "BVH",
+          "industry": "Bảo hiểm",
+          "netAssetPercent": 3.59,
+          "price": 56.8,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -0.53,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 35.04
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 10.23
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 6.94
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 6.22
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 6.12
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 5.79
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 5.66
+        },
+        {
+          "industry": "Bảo hiểm",
+          "assetPercent": 3.59
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 3.49
+        },
+        {
+          "industry": "Sản xuất Phụ trợ",
+          "assetPercent": 2.86
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 2.45
+        },
+        {
+          "industry": "Xây dựng",
+          "assetPercent": 2.33
+        },
+        {
+          "industry": "Bán buôn",
+          "assetPercent": 2.12
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 2.04
+        },
+        {
+          "industry": "Chế biến thủy sản",
+          "assetPercent": 1.51
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 0.84
+        }
+      ],
+      "website": "https://www.vcbf.com/quy-mo/cac-quy-mo/quy-dau-tu-co-phieu-hang-dau-vcbf/",
+      "closedOrderBookAt": "14:00"
+    },
+    {
+      "code": "BMFF",
+      "name": "QUỸ ĐẦU TƯ TĂNG TRƯỞNG BORDIER - MB FLAGSHIP",
+      "shortName": "BMFF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 15432.0,
+      "navToPrevious": 0.83,
+      "riskLevel": "Cao",
+      "managementFee": 1.8,
+      "totalAssetBillion": 520.6,
+      "rednessIndex": 0.4661,
+      "estimatedNavChange": -0.4499,
+      "estimatedNav": 15362.57,
+      "badge": {
+        "emoji": "🟢",
+        "label": "Xanh – Thị trường tốt",
+        "color": "green"
+      },
+      "performance": {
+        "navTo1Months": -2.43,
+        "navTo3Months": -3.93,
+        "navTo6Months": -5.56,
+        "navTo12Months": -2.17,
+        "navTo24Months": 24.09,
+        "navTo36Months": 48.63,
+        "navTo60Months": null,
+        "navTo7Years": null,
+        "navToEstablish": 54.32,
+        "annualizedReturn36Months": 14.12
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 12 tháng",
+            "months_min": 0,
+            "fee_pct": 2.0
+          },
+          {
+            "label": "12-24 tháng",
+            "months_min": 12,
+            "fee_pct": 1.0
+          },
+          {
+            "label": ">= 24 tháng",
+            "months_min": 24,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.8
+      },
+      "topHoldings": [
+        {
+          "stockCode": "ACB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 11.98,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
+          "isRed": true
+        },
+        {
+          "stockCode": "TCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 8.38,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
+          "isRed": true
+        },
+        {
+          "stockCode": "VIB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 6.13,
+          "price": 13.25,
+          "changeFromPrevious": 0.0,
+          "changeFromPreviousPercent": 0.0,
+          "isRed": false
+        },
+        {
+          "stockCode": "TPB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.01,
+          "price": 12.2,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.81,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 3.94,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 3.77,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        },
+        {
+          "stockCode": "TCI",
+          "industry": "Chứng khoán",
+          "netAssetPercent": 3.22,
+          "price": 9.0,
+          "changeFromPrevious": -0.15,
+          "changeFromPreviousPercent": -1.64,
+          "isRed": true
+        },
+        {
+          "stockCode": "QNS",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 3.03,
+          "price": 48.3,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.21,
+          "isRed": false
+        },
+        {
+          "stockCode": "DPR",
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "netAssetPercent": 2.95,
+          "price": 33.5,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -0.74,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 38.8
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 9.99
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 9.0
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 3.94
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 3.4
+        },
+        {
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "assetPercent": 2.95
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 2.36
+        },
+        {
+          "industry": "Sản xuất Thiết bị, máy móc",
+          "assetPercent": 2.29
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 1.83
+        },
+        {
+          "industry": "Nông - Lâm - Ngư",
+          "assetPercent": 0.96
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 0.5
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 0.05
+        }
+      ],
+      "website": "https://mbcapital.com.vn/",
+      "closedOrderBookAt": "14:30"
+    },
+    {
       "code": "BVPF",
       "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TRIỂN VỌNG BẢO VIỆT",
       "shortName": "BVPF",
@@ -3907,9 +4091,9 @@
       "riskLevel": "Cao",
       "managementFee": 1.5,
       "totalAssetBillion": 168.6,
-      "rednessIndex": 0.4152,
-      "estimatedNavChange": -0.2522,
-      "estimatedNav": 19500.69,
+      "rednessIndex": 0.4421,
+      "estimatedNavChange": -0.2015,
+      "estimatedNav": 19510.61,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -3953,18 +4137,18 @@
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 8.94,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "FPT",
           "industry": "Công nghệ và thông tin",
           "netAssetPercent": 8.83,
-          "price": 45.4,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.67,
+          "price": 45.8,
+          "changeFromPrevious": 0.7,
+          "changeFromPreviousPercent": 1.55,
           "isRed": false
         },
         {
@@ -3989,18 +4173,18 @@
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.94,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 5.08,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
@@ -4094,34 +4278,222 @@
       "closedOrderBookAt": "14:40"
     },
     {
-      "code": "BMFF",
-      "name": "QUỸ ĐẦU TƯ TĂNG TRƯỞNG BORDIER - MB FLAGSHIP",
-      "shortName": "BMFF",
+      "code": "GDEGF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TĂNG TRƯỞNG RỒNG VÀNG",
+      "shortName": "GDEGF",
       "fundType": "Quỹ cổ phiếu",
-      "nav": 15432.0,
-      "navToPrevious": 0.83,
-      "riskLevel": "Cao",
-      "managementFee": 1.8,
-      "totalAssetBillion": 520.6,
-      "rednessIndex": 0.4076,
-      "estimatedNavChange": -0.3978,
-      "estimatedNav": 15370.61,
+      "nav": 7843.12,
+      "navToPrevious": 0.67,
+      "riskLevel": "Trung bình",
+      "managementFee": 1.2,
+      "totalAssetBillion": 42.2,
+      "rednessIndex": 0.4362,
+      "estimatedNavChange": -0.3082,
+      "estimatedNav": 7818.95,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
         "color": "green"
       },
       "performance": {
-        "navTo1Months": -2.43,
-        "navTo3Months": -3.93,
-        "navTo6Months": -5.56,
-        "navTo12Months": -2.17,
-        "navTo24Months": 24.09,
-        "navTo36Months": 48.63,
+        "navTo1Months": -3.36,
+        "navTo3Months": -8.99,
+        "navTo6Months": -11.04,
+        "navTo12Months": -16.08,
+        "navTo24Months": null,
+        "navTo36Months": null,
         "navTo60Months": null,
         "navTo7Years": null,
-        "navToEstablish": 54.32,
-        "annualizedReturn36Months": 14.12
+        "navToEstablish": -21.57,
+        "annualizedReturn36Months": null
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 12 tháng",
+            "months_min": 0,
+            "fee_pct": 1.2
+          },
+          {
+            "label": "12-24 tháng",
+            "months_min": 12,
+            "fee_pct": 0.5
+          },
+          {
+            "label": ">= 24 tháng",
+            "months_min": 24,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.2
+      },
+      "topHoldings": [
+        {
+          "stockCode": "PHP",
+          "industry": "Vận tải - Kho bãi",
+          "netAssetPercent": 9.13,
+          "price": 42.4,
+          "changeFromPrevious": -0.4,
+          "changeFromPreviousPercent": -0.93,
+          "isRed": true
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 8.73,
+          "price": 20.1,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.25,
+          "isRed": false
+        },
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 6.39,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
+          "isRed": true
+        },
+        {
+          "stockCode": "MSN",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 4.96,
+          "price": 67.7,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -0.73,
+          "isRed": true
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 4.55,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
+          "isRed": true
+        },
+        {
+          "stockCode": "VNM",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 4.03,
+          "price": 54.9,
+          "changeFromPrevious": 0.6,
+          "changeFromPreviousPercent": 1.11,
+          "isRed": false
+        },
+        {
+          "stockCode": "FPT",
+          "industry": "Công nghệ và thông tin",
+          "netAssetPercent": 3.97,
+          "price": 45.8,
+          "changeFromPrevious": 0.7,
+          "changeFromPreviousPercent": 1.55,
+          "isRed": false
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 3.77,
+          "price": 29.9,
+          "changeFromPrevious": -0.45,
+          "changeFromPreviousPercent": -1.48,
+          "isRed": true
+        },
+        {
+          "stockCode": "TV2",
+          "industry": "Dịch vụ tư vấn, hỗ trợ",
+          "netAssetPercent": 3.76,
+          "price": 26.15,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.13,
+          "isRed": true
+        },
+        {
+          "stockCode": "DGW",
+          "industry": "Bán buôn",
+          "netAssetPercent": 3.34,
+          "price": 36.7,
+          "changeFromPrevious": -0.95,
+          "changeFromPreviousPercent": -2.52,
+          "isRed": true
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 13.07
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 9.13
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 8.99
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 8.73
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 4.55
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 3.97
+        },
+        {
+          "industry": "Dịch vụ tư vấn, hỗ trợ",
+          "assetPercent": 3.76
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 3.66
+        },
+        {
+          "industry": "Bán buôn",
+          "assetPercent": 3.34
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 1.65
+        }
+      ],
+      "website": "https://hdcap.vn/",
+      "closedOrderBookAt": "14:30"
+    },
+    {
+      "code": "VESAF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TĂNG TRƯỞNG CHIẾN LƯỢC VINACAPITAL",
+      "shortName": "VESAF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 29544.39,
+      "navToPrevious": 0.44,
+      "riskLevel": "Trung bình-Cao",
+      "managementFee": 1.75,
+      "totalAssetBillion": 2257.5,
+      "rednessIndex": 0.4358,
+      "estimatedNavChange": -0.3506,
+      "estimatedNav": 29440.81,
+      "badge": {
+        "emoji": "🟢",
+        "label": "Xanh – Thị trường tốt",
+        "color": "green"
+      },
+      "performance": {
+        "navTo1Months": -4.57,
+        "navTo3Months": -8.7,
+        "navTo6Months": -12.81,
+        "navTo12Months": -12.25,
+        "navTo24Months": -3.86,
+        "navTo36Months": 17.26,
+        "navTo60Months": 11.89,
+        "navTo7Years": 135.56,
+        "navToEstablish": 195.44,
+        "annualizedReturn36Months": 5.45
       },
       "fees": {
         "buyPct": 0.0,
@@ -4142,191 +4514,203 @@
             "fee_pct": 0.0
           }
         ],
-        "managementPct": 1.8
+        "managementPct": 1.75
       },
       "topHoldings": [
         {
-          "stockCode": "ACB",
+          "stockCode": "MBB",
           "industry": "Ngân hàng",
-          "netAssetPercent": 11.98,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
-          "isRed": true
-        },
-        {
-          "stockCode": "TCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 8.38,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "VIB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 6.13,
-          "price": 13.25,
-          "changeFromPrevious": 0.0,
-          "changeFromPreviousPercent": 0.0,
-          "isRed": false
-        },
-        {
-          "stockCode": "TPB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 5.01,
-          "price": 12.2,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.81,
+          "netAssetPercent": 6.42,
+          "price": 18.3,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.35,
           "isRed": true
         },
         {
           "stockCode": "HPG",
           "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 3.94,
+          "netAssetPercent": 6.36,
           "price": 20.1,
           "changeFromPrevious": 0.05,
           "changeFromPreviousPercent": 0.25,
           "isRed": false
         },
         {
+          "stockCode": "BVH",
+          "industry": "Bảo hiểm",
+          "netAssetPercent": 6.15,
+          "price": 56.8,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -0.53,
+          "isRed": true
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 5.96,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
+          "isRed": true
+        },
+        {
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.43,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
+          "isRed": true
+        },
+        {
           "stockCode": "CTG",
           "industry": "Ngân hàng",
-          "netAssetPercent": 3.77,
+          "netAssetPercent": 4.98,
           "price": 29.9,
           "changeFromPrevious": -0.45,
           "changeFromPreviousPercent": -1.48,
           "isRed": true
         },
         {
-          "stockCode": "TCI",
-          "industry": "Chứng khoán",
-          "netAssetPercent": 3.22,
-          "price": 9.0,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -1.64,
+          "stockCode": "ACB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.46,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
-          "stockCode": "QNS",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 3.03,
-          "price": 48.2,
-          "changeFromPrevious": 0.0,
-          "changeFromPreviousPercent": 0.0,
+          "stockCode": "CTR",
+          "industry": "Công nghệ và thông tin",
+          "netAssetPercent": 4.28,
+          "price": 57.6,
+          "changeFromPrevious": 0.6,
+          "changeFromPreviousPercent": 1.05,
           "isRed": false
         },
         {
-          "stockCode": "DPR",
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 2.95,
-          "price": 33.6,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.44,
+          "stockCode": "REE",
+          "industry": "Thiết bị điện",
+          "netAssetPercent": 4.27,
+          "price": 44.25,
+          "changeFromPrevious": 0.25,
+          "changeFromPreviousPercent": 0.57,
+          "isRed": false
+        },
+        {
+          "stockCode": "VRE",
+          "industry": "Bất động sản",
+          "netAssetPercent": 4.24,
+          "price": 23.5,
+          "changeFromPrevious": -0.6,
+          "changeFromPreviousPercent": -2.49,
           "isRed": true
         }
       ],
       "industries": [
         {
           "industry": "Ngân hàng",
-          "assetPercent": 38.8
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 9.99
-        },
-        {
-          "industry": "Chứng khoán",
-          "assetPercent": 9.0
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 3.94
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 3.4
-        },
-        {
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "assetPercent": 2.95
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 2.36
-        },
-        {
-          "industry": "Sản xuất Thiết bị, máy móc",
-          "assetPercent": 2.29
-        },
-        {
-          "industry": "Thiết bị điện",
-          "assetPercent": 1.83
-        },
-        {
-          "industry": "Nông - Lâm - Ngư",
-          "assetPercent": 0.96
+          "assetPercent": 29.64
         },
         {
           "industry": "Bán lẻ",
-          "assetPercent": 0.5
+          "assetPercent": 8.86
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 8.51
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 6.72
+        },
+        {
+          "industry": "Bảo hiểm",
+          "assetPercent": 6.15
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 5.46
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 4.27
         },
         {
           "industry": "Tiện ích",
-          "assetPercent": 0.05
+          "assetPercent": 3.96
+        },
+        {
+          "industry": "Chế biến thủy sản",
+          "assetPercent": 2.82
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 2.78
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 2.59
+        },
+        {
+          "industry": "Sản xuất Phụ trợ",
+          "assetPercent": 2.25
+        },
+        {
+          "industry": "Dịch vụ viễn thông",
+          "assetPercent": 1.09
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 0.93
         }
       ],
-      "website": "https://mbcapital.com.vn/",
-      "closedOrderBookAt": "14:30"
+      "website": "https://wm.vinacapital.com/quy-dau-tu-co-phieu-tiep-can-thi-truong-viet-nam-vesaf",
+      "closedOrderBookAt": "14:40"
     },
     {
-      "code": "SSISCA",
-      "name": "QUỸ ĐẦU TƯ LỢI THẾ CẠNH TRANH BỀN VỮNG SSI",
-      "shortName": "SSISCA",
+      "code": "VCAMDF",
+      "name": "QUỸ ĐẦU TƯ BẢN VIỆT DISCOVERY",
+      "shortName": "VCAMDF",
       "fundType": "Quỹ cổ phiếu",
-      "nav": 39557.22,
-      "navToPrevious": 0.75,
-      "riskLevel": "Trung bình",
-      "managementFee": 1.75,
-      "totalAssetBillion": 1245.2,
-      "rednessIndex": 0.3978,
-      "estimatedNavChange": -0.3692,
-      "estimatedNav": 39411.17,
+      "nav": 9719.85,
+      "navToPrevious": 0.41,
+      "riskLevel": "Cao",
+      "managementFee": 1.5,
+      "totalAssetBillion": 32.0,
+      "rednessIndex": 0.4307,
+      "estimatedNavChange": -0.3653,
+      "estimatedNav": 9684.34,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
         "color": "green"
       },
       "performance": {
-        "navTo1Months": -2.44,
-        "navTo3Months": -7.05,
-        "navTo6Months": -10.08,
-        "navTo12Months": -11.28,
-        "navTo24Months": -0.4,
-        "navTo36Months": 35.51,
-        "navTo60Months": 22.29,
-        "navTo7Years": 115.16,
-        "navToEstablish": 295.57,
-        "annualizedReturn36Months": 10.66
+        "navTo1Months": -3.42,
+        "navTo3Months": -7.58,
+        "navTo6Months": -10.59,
+        "navTo12Months": -13.86,
+        "navTo24Months": 2.01,
+        "navTo36Months": null,
+        "navTo60Months": null,
+        "navTo7Years": null,
+        "navToEstablish": -2.8,
+        "annualizedReturn36Months": null
       },
       "fees": {
         "buyPct": 0.0,
         "sell": [
           {
-            "label": "< 6 tháng",
+            "label": "< 12 tháng",
             "months_min": 0,
-            "fee_pct": 2.5
-          },
-          {
-            "label": "6-12 tháng",
-            "months_min": 6,
-            "fee_pct": 2.0
+            "fee_pct": 1.0
           },
           {
             "label": "12-24 tháng",
             "months_min": 12,
-            "fee_pct": 1.5
+            "fee_pct": 0.5
           },
           {
             "label": ">= 24 tháng",
@@ -4334,152 +4718,148 @@
             "fee_pct": 0.0
           }
         ],
-        "managementPct": 1.75
+        "managementPct": 1.5
       },
       "topHoldings": [
         {
-          "stockCode": "HDB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 7.58,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
-          "isRed": true
-        },
-        {
-          "stockCode": "TCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 7.31,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 6.96,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.69,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        },
-        {
-          "stockCode": "VCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.44,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
-          "isRed": true
-        },
-        {
-          "stockCode": "TCX",
-          "industry": "Chứng khoán",
-          "netAssetPercent": 3.99,
-          "price": 27.4,
-          "changeFromPrevious": 0.15,
-          "changeFromPreviousPercent": 0.55,
-          "isRed": false
-        },
-        {
           "stockCode": "CTG",
           "industry": "Ngân hàng",
-          "netAssetPercent": 3.46,
+          "netAssetPercent": 8.96,
           "price": 29.9,
           "changeFromPrevious": -0.45,
           "changeFromPreviousPercent": -1.48,
           "isRed": true
         },
         {
-          "stockCode": "CTD",
-          "industry": "Xây dựng",
-          "netAssetPercent": 3.26,
-          "price": 67.0,
-          "changeFromPrevious": -1.0,
-          "changeFromPreviousPercent": -1.47,
+          "stockCode": "VNM",
+          "industry": "Thực phẩm - Đồ uống",
+          "netAssetPercent": 5.89,
+          "price": 54.9,
+          "changeFromPrevious": 0.6,
+          "changeFromPreviousPercent": 1.11,
+          "isRed": false
+        },
+        {
+          "stockCode": "TLG",
+          "industry": "Sản xuất Phụ trợ",
+          "netAssetPercent": 5.4,
+          "price": 52.1,
+          "changeFromPrevious": -0.2,
+          "changeFromPreviousPercent": -0.38,
+          "isRed": true
+        },
+        {
+          "stockCode": "BVH",
+          "industry": "Bảo hiểm",
+          "netAssetPercent": 4.49,
+          "price": 56.8,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -0.53,
+          "isRed": true
+        },
+        {
+          "stockCode": "IDC",
+          "industry": "Tiện ích",
+          "netAssetPercent": 4.45,
+          "price": 34.9,
+          "changeFromPrevious": -0.4,
+          "changeFromPreviousPercent": -1.13,
+          "isRed": true
+        },
+        {
+          "stockCode": "NTP",
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "netAssetPercent": 4.31,
+          "price": 52.5,
+          "changeFromPrevious": -0.8,
+          "changeFromPreviousPercent": -1.5,
+          "isRed": true
+        },
+        {
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.16,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
+          "isRed": true
+        },
+        {
+          "stockCode": "BID",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.01,
+          "price": 29.8,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.33,
+          "isRed": true
+        },
+        {
+          "stockCode": "BVB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.01,
+          "price": 10.45,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.95,
           "isRed": true
         },
         {
           "stockCode": "PHR",
           "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 3.24,
-          "price": 27.65,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.54,
+          "netAssetPercent": 4.0,
+          "price": 27.25,
+          "changeFromPrevious": -0.55,
+          "changeFromPreviousPercent": -1.98,
           "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 2.66,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
         }
       ],
       "industries": [
         {
           "industry": "Ngân hàng",
-          "assetPercent": 30.62
+          "assetPercent": 23.33
         },
         {
-          "industry": "Bán lẻ",
-          "assetPercent": 6.96
-        },
-        {
-          "industry": "Chứng khoán",
-          "assetPercent": 3.99
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 3.29
-        },
-        {
-          "industry": "Xây dựng",
-          "assetPercent": 3.26
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 3.25
+          "industry": "Tiện ích",
+          "assetPercent": 11.88
         },
         {
           "industry": "Sản xuất Nhựa - Hóa chất",
-          "assetPercent": 3.24
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 2.66
-        },
-        {
-          "industry": "Khai khoáng",
-          "assetPercent": 2.41
-        },
-        {
-          "industry": "Thiết bị điện",
-          "assetPercent": 2.37
+          "assetPercent": 8.31
         },
         {
           "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 1.58
+          "assetPercent": 5.89
         },
         {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 0.27
+          "industry": "Sản xuất Phụ trợ",
+          "assetPercent": 5.4
+        },
+        {
+          "industry": "Bảo hiểm",
+          "assetPercent": 4.49
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 3.85
+        },
+        {
+          "industry": "Dịch vụ viễn thông",
+          "assetPercent": 3.8
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 3.61
+        },
+        {
+          "industry": "Nguyên vật liệu/hóa chất",
+          "assetPercent": 3.53
+        },
+        {
+          "industry": "Tài chính khác",
+          "assetPercent": 3.21
         }
       ],
-      "website": "https://www.ssi.com.vn/ssiam/hieu-qua-dau-tu-cua-quy-ssi-sca",
-      "closedOrderBookAt": "14:40"
+      "website": "https://vietcapital.com.vn/",
+      "closedOrderBookAt": "14:45"
     },
     {
       "code": "VNDAF",
@@ -4491,9 +4871,9 @@
       "riskLevel": "Trung bình",
       "managementFee": 1.5,
       "totalAssetBillion": 283.0,
-      "rednessIndex": 0.3852,
-      "estimatedNavChange": -0.1357,
-      "estimatedNav": 17476.88,
+      "rednessIndex": 0.4185,
+      "estimatedNavChange": -0.2024,
+      "estimatedNav": 17465.21,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -4547,36 +4927,36 @@
           "stockCode": "VNM",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 18.6,
-          "price": 55.0,
-          "changeFromPrevious": 0.7,
-          "changeFromPreviousPercent": 1.29,
+          "price": 54.9,
+          "changeFromPrevious": 0.6,
+          "changeFromPreviousPercent": 1.11,
           "isRed": false
         },
         {
           "stockCode": "KDH",
           "industry": "Bất động sản",
           "netAssetPercent": 9.41,
-          "price": 13.5,
-          "changeFromPrevious": -0.3,
-          "changeFromPreviousPercent": -2.17,
+          "price": 13.55,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -1.81,
           "isRed": true
         },
         {
           "stockCode": "EIB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.25,
-          "price": 15.15,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.98,
+          "price": 15.1,
+          "changeFromPrevious": -0.2,
+          "changeFromPreviousPercent": -1.31,
           "isRed": true
         },
         {
           "stockCode": "NLG",
           "industry": "Bất động sản",
           "netAssetPercent": 4.14,
-          "price": 20.6,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -2.14,
+          "price": 20.5,
+          "changeFromPrevious": -0.55,
+          "changeFromPreviousPercent": -2.61,
           "isRed": true
         },
         {
@@ -4601,27 +4981,27 @@
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.81,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.71,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "CTD",
           "industry": "Xây dựng",
           "netAssetPercent": 1.49,
-          "price": 67.0,
-          "changeFromPrevious": -1.0,
-          "changeFromPreviousPercent": -1.47,
+          "price": 66.9,
+          "changeFromPrevious": -1.1,
+          "changeFromPreviousPercent": -1.62,
           "isRed": true
         }
       ],
@@ -4663,194 +5043,6 @@
       "closedOrderBookAt": "14:45"
     },
     {
-      "code": "GDEGF",
-      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TĂNG TRƯỞNG RỒNG VÀNG",
-      "shortName": "GDEGF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 7843.12,
-      "navToPrevious": 0.67,
-      "riskLevel": "Trung bình",
-      "managementFee": 1.2,
-      "totalAssetBillion": 42.2,
-      "rednessIndex": 0.3782,
-      "estimatedNavChange": -0.2778,
-      "estimatedNav": 7821.33,
-      "badge": {
-        "emoji": "🟢",
-        "label": "Xanh – Thị trường tốt",
-        "color": "green"
-      },
-      "performance": {
-        "navTo1Months": -3.36,
-        "navTo3Months": -8.99,
-        "navTo6Months": -11.04,
-        "navTo12Months": -16.08,
-        "navTo24Months": null,
-        "navTo36Months": null,
-        "navTo60Months": null,
-        "navTo7Years": null,
-        "navToEstablish": -21.57,
-        "annualizedReturn36Months": null
-      },
-      "fees": {
-        "buyPct": 0.0,
-        "sell": [
-          {
-            "label": "< 12 tháng",
-            "months_min": 0,
-            "fee_pct": 1.2
-          },
-          {
-            "label": "12-24 tháng",
-            "months_min": 12,
-            "fee_pct": 0.5
-          },
-          {
-            "label": ">= 24 tháng",
-            "months_min": 24,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.2
-      },
-      "topHoldings": [
-        {
-          "stockCode": "PHP",
-          "industry": "Vận tải - Kho bãi",
-          "netAssetPercent": 9.13,
-          "price": 42.6,
-          "changeFromPrevious": -0.2,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "HPG",
-          "industry": "Vật liệu xây dựng",
-          "netAssetPercent": 8.73,
-          "price": 20.1,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
-          "isRed": false
-        },
-        {
-          "stockCode": "MBB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 6.39,
-          "price": 18.3,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.35,
-          "isRed": true
-        },
-        {
-          "stockCode": "MSN",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 4.96,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
-          "isRed": true
-        },
-        {
-          "stockCode": "MWG",
-          "industry": "Bán lẻ",
-          "netAssetPercent": 4.55,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
-          "isRed": true
-        },
-        {
-          "stockCode": "VNM",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 4.03,
-          "price": 55.0,
-          "changeFromPrevious": 0.7,
-          "changeFromPreviousPercent": 1.29,
-          "isRed": false
-        },
-        {
-          "stockCode": "FPT",
-          "industry": "Công nghệ và thông tin",
-          "netAssetPercent": 3.97,
-          "price": 45.4,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.67,
-          "isRed": false
-        },
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 3.77,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
-        },
-        {
-          "stockCode": "TV2",
-          "industry": "Dịch vụ tư vấn, hỗ trợ",
-          "netAssetPercent": 3.76,
-          "price": 26.2,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -0.95,
-          "isRed": true
-        },
-        {
-          "stockCode": "DGW",
-          "industry": "Bán buôn",
-          "netAssetPercent": 3.34,
-          "price": 36.8,
-          "changeFromPrevious": -0.85,
-          "changeFromPreviousPercent": -2.26,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 13.07
-        },
-        {
-          "industry": "Vận tải - Kho bãi",
-          "assetPercent": 9.13
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 8.99
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 8.73
-        },
-        {
-          "industry": "Bán lẻ",
-          "assetPercent": 4.55
-        },
-        {
-          "industry": "Công nghệ và thông tin",
-          "assetPercent": 3.97
-        },
-        {
-          "industry": "Dịch vụ tư vấn, hỗ trợ",
-          "assetPercent": 3.76
-        },
-        {
-          "industry": "Bất động sản",
-          "assetPercent": 3.66
-        },
-        {
-          "industry": "Bán buôn",
-          "assetPercent": 3.34
-        },
-        {
-          "industry": "Tiện ích",
-          "assetPercent": 1.65
-        }
-      ],
-      "website": "https://hdcap.vn/",
-      "closedOrderBookAt": "14:30"
-    },
-    {
       "code": "BVFED",
       "name": "QUỸ ĐẦU TƯ CỔ PHIẾU NĂNG ĐỘNG BẢO VIỆT",
       "shortName": "BVFED",
@@ -4860,9 +5052,9 @@
       "riskLevel": "Trung bình",
       "managementFee": 1.0,
       "totalAssetBillion": 282.7,
-      "rednessIndex": 0.3488,
-      "estimatedNavChange": -0.2717,
-      "estimatedNav": 28018.67,
+      "rednessIndex": 0.3962,
+      "estimatedNavChange": -0.2557,
+      "estimatedNav": 28023.16,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -4915,45 +5107,45 @@
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 6.36,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         },
         {
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.72,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.63,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "FPT",
           "industry": "Công nghệ và thông tin",
           "netAssetPercent": 5.4,
-          "price": 45.4,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.67,
+          "price": 45.8,
+          "changeFromPrevious": 0.7,
+          "changeFromPreviousPercent": 1.55,
           "isRed": false
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.32,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -4969,9 +5161,9 @@
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 4.42,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
@@ -4987,9 +5179,9 @@
           "stockCode": "MSN",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 2.73,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
+          "price": 67.7,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -0.73,
           "isRed": true
         }
       ],
@@ -5047,198 +5239,6 @@
       "closedOrderBookAt": "14:40"
     },
     {
-      "code": "VCAMDF",
-      "name": "QUỸ ĐẦU TƯ BẢN VIỆT DISCOVERY",
-      "shortName": "VCAMDF",
-      "fundType": "Quỹ cổ phiếu",
-      "nav": 9719.85,
-      "navToPrevious": 0.41,
-      "riskLevel": "Cao",
-      "managementFee": 1.5,
-      "totalAssetBillion": 32.0,
-      "rednessIndex": 0.3232,
-      "estimatedNavChange": -0.2231,
-      "estimatedNav": 9698.17,
-      "badge": {
-        "emoji": "🟢",
-        "label": "Xanh – Thị trường tốt",
-        "color": "green"
-      },
-      "performance": {
-        "navTo1Months": -3.42,
-        "navTo3Months": -7.58,
-        "navTo6Months": -10.59,
-        "navTo12Months": -13.86,
-        "navTo24Months": 2.01,
-        "navTo36Months": null,
-        "navTo60Months": null,
-        "navTo7Years": null,
-        "navToEstablish": -2.8,
-        "annualizedReturn36Months": null
-      },
-      "fees": {
-        "buyPct": 0.0,
-        "sell": [
-          {
-            "label": "< 12 tháng",
-            "months_min": 0,
-            "fee_pct": 1.0
-          },
-          {
-            "label": "12-24 tháng",
-            "months_min": 12,
-            "fee_pct": 0.5
-          },
-          {
-            "label": ">= 24 tháng",
-            "months_min": 24,
-            "fee_pct": 0.0
-          }
-        ],
-        "managementPct": 1.5
-      },
-      "topHoldings": [
-        {
-          "stockCode": "CTG",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 8.96,
-          "price": 29.9,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -1.48,
-          "isRed": true
-        },
-        {
-          "stockCode": "VNM",
-          "industry": "Thực phẩm - Đồ uống",
-          "netAssetPercent": 5.89,
-          "price": 55.0,
-          "changeFromPrevious": 0.7,
-          "changeFromPreviousPercent": 1.29,
-          "isRed": false
-        },
-        {
-          "stockCode": "TLG",
-          "industry": "Sản xuất Phụ trợ",
-          "netAssetPercent": 5.4,
-          "price": 52.1,
-          "changeFromPrevious": -0.2,
-          "changeFromPreviousPercent": -0.38,
-          "isRed": true
-        },
-        {
-          "stockCode": "BVH",
-          "industry": "Bảo hiểm",
-          "netAssetPercent": 4.49,
-          "price": 56.5,
-          "changeFromPrevious": -0.6,
-          "changeFromPreviousPercent": -1.05,
-          "isRed": true
-        },
-        {
-          "stockCode": "IDC",
-          "industry": "Tiện ích",
-          "netAssetPercent": 4.45,
-          "price": 34.8,
-          "changeFromPrevious": -0.5,
-          "changeFromPreviousPercent": -1.42,
-          "isRed": true
-        },
-        {
-          "stockCode": "NTP",
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 4.31,
-          "price": 53.6,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.56,
-          "isRed": false
-        },
-        {
-          "stockCode": "VCB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.16,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
-          "isRed": true
-        },
-        {
-          "stockCode": "BID",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.01,
-          "price": 29.85,
-          "changeFromPrevious": -0.05,
-          "changeFromPreviousPercent": -0.17,
-          "isRed": true
-        },
-        {
-          "stockCode": "BVB",
-          "industry": "Ngân hàng",
-          "netAssetPercent": 4.01,
-          "price": 10.5,
-          "changeFromPrevious": -0.05,
-          "changeFromPreviousPercent": -0.47,
-          "isRed": true
-        },
-        {
-          "stockCode": "PHR",
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "netAssetPercent": 4.0,
-          "price": 27.65,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.54,
-          "isRed": true
-        }
-      ],
-      "industries": [
-        {
-          "industry": "Ngân hàng",
-          "assetPercent": 23.33
-        },
-        {
-          "industry": "Tiện ích",
-          "assetPercent": 11.88
-        },
-        {
-          "industry": "Sản xuất Nhựa - Hóa chất",
-          "assetPercent": 8.31
-        },
-        {
-          "industry": "Thực phẩm - Đồ uống",
-          "assetPercent": 5.89
-        },
-        {
-          "industry": "Sản xuất Phụ trợ",
-          "assetPercent": 5.4
-        },
-        {
-          "industry": "Bảo hiểm",
-          "assetPercent": 4.49
-        },
-        {
-          "industry": "Vật liệu xây dựng",
-          "assetPercent": 3.85
-        },
-        {
-          "industry": "Dịch vụ viễn thông",
-          "assetPercent": 3.8
-        },
-        {
-          "industry": "Khai khoáng",
-          "assetPercent": 3.61
-        },
-        {
-          "industry": "Nguyên vật liệu/hóa chất",
-          "assetPercent": 3.53
-        },
-        {
-          "industry": "Tài chính khác",
-          "assetPercent": 3.21
-        }
-      ],
-      "website": "https://vietcapital.com.vn/",
-      "closedOrderBookAt": "14:45"
-    },
-    {
       "code": "VCBF-AIF",
       "name": "QUỸ ĐẦU TƯ THU NHẬP CHỦ ĐỘNG VCBF",
       "shortName": "VCBF-AIF",
@@ -5248,9 +5248,9 @@
       "riskLevel": "Trung bình",
       "managementFee": 1.9,
       "totalAssetBillion": 460.3,
-      "rednessIndex": 0.3229,
-      "estimatedNavChange": -0.0861,
-      "estimatedNav": 10113.52,
+      "rednessIndex": 0.3459,
+      "estimatedNavChange": -0.1242,
+      "estimatedNav": 10109.67,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -5308,45 +5308,45 @@
           "stockCode": "VNM",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 5.67,
-          "price": 55.0,
-          "changeFromPrevious": 0.7,
-          "changeFromPreviousPercent": 1.29,
+          "price": 54.9,
+          "changeFromPrevious": 0.6,
+          "changeFromPreviousPercent": 1.11,
           "isRed": false
         },
         {
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.6,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.53,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 4.36,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "BWE",
           "industry": "Tiện ích",
           "netAssetPercent": 4.12,
-          "price": 42.5,
-          "changeFromPrevious": 1.4,
-          "changeFromPreviousPercent": 3.41,
+          "price": 42.15,
+          "changeFromPrevious": 1.05,
+          "changeFromPreviousPercent": 2.55,
           "isRed": false
         },
         {
@@ -5362,9 +5362,9 @@
           "stockCode": "FPT",
           "industry": "Công nghệ và thông tin",
           "netAssetPercent": 3.46,
-          "price": 45.4,
-          "changeFromPrevious": 0.3,
-          "changeFromPreviousPercent": 0.67,
+          "price": 45.8,
+          "changeFromPrevious": 0.7,
+          "changeFromPreviousPercent": 1.55,
           "isRed": false
         },
         {
@@ -5469,9 +5469,9 @@
       "riskLevel": "Cao",
       "managementFee": 1.5,
       "totalAssetBillion": 124.7,
-      "rednessIndex": 0.2776,
-      "estimatedNavChange": -0.2034,
-      "estimatedNav": 11748.69,
+      "rednessIndex": 0.3103,
+      "estimatedNavChange": -0.2309,
+      "estimatedNav": 11745.46,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -5520,18 +5520,18 @@
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 5.02,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.6,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -5547,36 +5547,36 @@
           "stockCode": "MSN",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 4.24,
-          "price": 67.8,
-          "changeFromPrevious": -0.4,
-          "changeFromPreviousPercent": -0.59,
+          "price": 67.7,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -0.73,
           "isRed": true
         },
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.18,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 4.02,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "VNM",
           "industry": "Thực phẩm - Đồ uống",
           "netAssetPercent": 4.01,
-          "price": 55.0,
-          "changeFromPrevious": 0.7,
-          "changeFromPreviousPercent": 1.29,
+          "price": 54.9,
+          "changeFromPrevious": 0.6,
+          "changeFromPreviousPercent": 1.11,
           "isRed": false
         },
         {
@@ -5592,18 +5592,18 @@
           "stockCode": "ACB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.71,
-          "price": 20.0,
-          "changeFromPrevious": -0.35,
-          "changeFromPreviousPercent": -1.72,
+          "price": 20.05,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.47,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.67,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         }
       ],
@@ -5678,9 +5678,9 @@
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.5,
       "totalAssetBillion": 164.0,
-      "rednessIndex": 0.2352,
-      "estimatedNavChange": -0.1711,
-      "estimatedNav": 15216.85,
+      "rednessIndex": 0.3071,
+      "estimatedNavChange": -0.2403,
+      "estimatedNav": 15206.3,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -5724,36 +5724,36 @@
           "stockCode": "GMD",
           "industry": "Vận tải - Kho bãi",
           "netAssetPercent": 5.02,
-          "price": 48.0,
-          "changeFromPrevious": -0.45,
-          "changeFromPreviousPercent": -0.93,
+          "price": 47.95,
+          "changeFromPrevious": -0.5,
+          "changeFromPreviousPercent": -1.03,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 5.01,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "VCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.87,
-          "price": 49.35,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.3,
+          "price": 49.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.2,
           "isRed": true
         },
         {
           "stockCode": "TCB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.84,
-          "price": 21.1,
-          "changeFromPrevious": -0.1,
-          "changeFromPreviousPercent": -0.47,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         },
         {
@@ -5769,9 +5769,9 @@
           "stockCode": "VPB",
           "industry": "Ngân hàng",
           "netAssetPercent": 4.27,
-          "price": 20.15,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.25,
+          "price": 20.2,
+          "changeFromPrevious": 0.1,
+          "changeFromPreviousPercent": 0.5,
           "isRed": false
         },
         {
@@ -5796,18 +5796,18 @@
           "stockCode": "BSR",
           "industry": "Sản xuất",
           "netAssetPercent": 3.82,
-          "price": 23.5,
-          "changeFromPrevious": 0.05,
-          "changeFromPreviousPercent": 0.21,
-          "isRed": false
+          "price": 23.3,
+          "changeFromPrevious": -0.15,
+          "changeFromPreviousPercent": -0.64,
+          "isRed": true
         },
         {
           "stockCode": "HDB",
           "industry": "Ngân hàng",
           "netAssetPercent": 3.48,
-          "price": 20.95,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -1.18,
+          "price": 20.9,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.42,
           "isRed": true
         }
       ],
@@ -5886,9 +5886,9 @@
       "riskLevel": "Trung bình-Cao",
       "managementFee": 1.3,
       "totalAssetBillion": 64.4,
-      "rednessIndex": 0.1719,
-      "estimatedNavChange": -0.0447,
-      "estimatedNav": 10847.33,
+      "rednessIndex": 0.1763,
+      "estimatedNavChange": -0.1026,
+      "estimatedNav": 10841.05,
       "badge": {
         "emoji": "🟢",
         "label": "Xanh – Thị trường tốt",
@@ -5936,82 +5936,82 @@
           "stockCode": "FMC",
           "industry": "Chế biến thủy sản",
           "netAssetPercent": 4.77,
-          "price": 33.4,
-          "changeFromPrevious": 0.2,
-          "changeFromPreviousPercent": 0.6,
-          "isRed": false
+          "price": 33.1,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.3,
+          "isRed": true
         },
         {
           "stockCode": "DPR",
           "industry": "Sản xuất Nhựa - Hóa chất",
           "netAssetPercent": 4.68,
-          "price": 33.6,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -0.44,
+          "price": 33.5,
+          "changeFromPrevious": -0.25,
+          "changeFromPreviousPercent": -0.74,
           "isRed": true
         },
         {
           "stockCode": "MWG",
           "industry": "Bán lẻ",
           "netAssetPercent": 4.56,
-          "price": 67.9,
-          "changeFromPrevious": -0.8,
-          "changeFromPreviousPercent": -1.16,
+          "price": 68.0,
+          "changeFromPrevious": -0.7,
+          "changeFromPreviousPercent": -1.02,
           "isRed": true
         },
         {
           "stockCode": "VIP",
           "industry": "Vận tải - Kho bãi",
           "netAssetPercent": 3.05,
-          "price": 9.62,
-          "changeFromPrevious": -0.08,
-          "changeFromPreviousPercent": -0.82,
+          "price": 9.69,
+          "changeFromPrevious": -0.01,
+          "changeFromPreviousPercent": -0.1,
           "isRed": true
         },
         {
           "stockCode": "PNJ",
           "industry": "Sản xuất Phụ trợ",
           "netAssetPercent": 2.91,
-          "price": 12.25,
-          "changeFromPrevious": -0.15,
-          "changeFromPreviousPercent": -1.21,
+          "price": 12.35,
+          "changeFromPrevious": -0.05,
+          "changeFromPreviousPercent": -0.4,
           "isRed": true
         },
         {
           "stockCode": "BWE",
           "industry": "Tiện ích",
           "netAssetPercent": 2.89,
-          "price": 42.5,
-          "changeFromPrevious": 1.4,
-          "changeFromPreviousPercent": 3.41,
+          "price": 42.15,
+          "changeFromPrevious": 1.05,
+          "changeFromPreviousPercent": 2.55,
           "isRed": false
         },
         {
           "stockCode": "DRI",
           "industry": "Sản phẩm cao su",
           "netAssetPercent": 2.51,
-          "price": 12.7,
-          "changeFromPrevious": 0.0,
-          "changeFromPreviousPercent": 0.0,
-          "isRed": false
+          "price": 12.6,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.79,
+          "isRed": true
         },
         {
           "stockCode": "TV2",
           "industry": "Dịch vụ tư vấn, hỗ trợ",
           "netAssetPercent": 2.08,
-          "price": 26.2,
-          "changeFromPrevious": -0.25,
-          "changeFromPreviousPercent": -0.95,
+          "price": 26.15,
+          "changeFromPrevious": -0.3,
+          "changeFromPreviousPercent": -1.13,
           "isRed": true
         },
         {
           "stockCode": "SIP",
           "industry": "Tiện ích",
           "netAssetPercent": 1.82,
-          "price": 41.5,
-          "changeFromPrevious": 0.0,
-          "changeFromPreviousPercent": 0.0,
-          "isRed": false
+          "price": 41.4,
+          "changeFromPrevious": -0.1,
+          "changeFromPreviousPercent": -0.24,
+          "isRed": true
         }
       ],
       "industries": [
