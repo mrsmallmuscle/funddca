@@ -1,13 +1,10 @@
 {
-  "lastUpdated": "2026-12-09T21:07:56.855148+07:00",
-  "lastUpdatedStr": "21:07 09/12/2026",
-  "nextUpdate": "2026-12-09T22:07:56.855148+07:00",
+  "lastUpdated": "2026-12-09T22:52:30.783645+07:00",
+  "lastUpdatedStr": "22:52 09/12/2026",
+  "nextUpdate": "2026-12-09T23:52:30.783645+07:00",
   "tradingDate": "2026-12-09",
-  "totalFunds": 28,
-  "failedFunds": [
-    "VESAF",
-    "VEOF"
-  ],
+  "totalFunds": 30,
+  "failedFunds": [],
   "funds": [
     {
       "code": "VCAMDF",
@@ -196,6 +193,210 @@
       ],
       "website": "https://vietcapital.com.vn/",
       "closedOrderBookAt": "14:45"
+    },
+    {
+      "code": "VESAF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU TĂNG TRƯỞNG CHIẾN LƯỢC VINACAPITAL",
+      "shortName": "VESAF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 29239.55,
+      "navToPrevious": -0.82,
+      "riskLevel": "Trung bình-Cao",
+      "managementFee": 1.75,
+      "totalAssetBillion": 2137.4,
+      "rednessIndex": 0.142,
+      "estimatedNavChange": 0.5434,
+      "estimatedNav": 29398.44,
+      "badge": {
+        "emoji": "🟢",
+        "label": "Xanh – Thị trường tốt",
+        "color": "green"
+      },
+      "performance": {
+        "navTo1Months": -4.86,
+        "navTo3Months": -7.26,
+        "navTo6Months": -12.33,
+        "navTo12Months": -15.17,
+        "navTo24Months": -7.06,
+        "navTo36Months": 14.12,
+        "navTo60Months": 13.83,
+        "navTo7Years": 135.97,
+        "navToEstablish": 192.4,
+        "annualizedReturn36Months": 4.5
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 12 tháng",
+            "months_min": 0,
+            "fee_pct": 2.0
+          },
+          {
+            "label": "12-24 tháng",
+            "months_min": 12,
+            "fee_pct": 1.0
+          },
+          {
+            "label": ">= 24 tháng",
+            "months_min": 24,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.75
+      },
+      "topHoldings": [
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 6.9,
+          "price": 70.8,
+          "changeFromPrevious": 1.7,
+          "changeFromPreviousPercent": 2.46,
+          "isRed": false
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 6.86,
+          "price": 20.0,
+          "changeFromPrevious": 0.3,
+          "changeFromPreviousPercent": 1.52,
+          "isRed": false
+        },
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 6.85,
+          "price": 18.5,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.27,
+          "isRed": false
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.41,
+          "price": 29.9,
+          "changeFromPrevious": 0.15,
+          "changeFromPreviousPercent": 0.5,
+          "isRed": false
+        },
+        {
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.36,
+          "price": 49.35,
+          "changeFromPrevious": 1.65,
+          "changeFromPreviousPercent": 3.46,
+          "isRed": false
+        },
+        {
+          "stockCode": "BVH",
+          "industry": "Bảo hiểm",
+          "netAssetPercent": 4.68,
+          "price": 56.6,
+          "changeFromPrevious": -0.8,
+          "changeFromPreviousPercent": -1.39,
+          "isRed": true
+        },
+        {
+          "stockCode": "VRE",
+          "industry": "Bất động sản",
+          "netAssetPercent": 4.42,
+          "price": 23.55,
+          "changeFromPrevious": 0.45,
+          "changeFromPreviousPercent": 1.95,
+          "isRed": false
+        },
+        {
+          "stockCode": "CTR",
+          "industry": "Công nghệ và thông tin",
+          "netAssetPercent": 4.33,
+          "price": 59.4,
+          "changeFromPrevious": -0.4,
+          "changeFromPreviousPercent": -0.67,
+          "isRed": true
+        },
+        {
+          "stockCode": "IDC",
+          "industry": "Tiện ích",
+          "netAssetPercent": 4.32,
+          "price": 35.6,
+          "changeFromPrevious": -0.4,
+          "changeFromPreviousPercent": -1.11,
+          "isRed": true
+        },
+        {
+          "stockCode": "REE",
+          "industry": "Thiết bị điện",
+          "netAssetPercent": 4.3,
+          "price": 44.25,
+          "changeFromPrevious": 0.95,
+          "changeFromPreviousPercent": 2.19,
+          "isRed": false
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 29.59
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 9.82
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 9.01
+        },
+        {
+          "industry": "Công nghệ và thông tin",
+          "assetPercent": 6.62
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 5.61
+        },
+        {
+          "industry": "Bảo hiểm",
+          "assetPercent": 4.68
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 4.32
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 4.3
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 4.27
+        },
+        {
+          "industry": "Chế biến thủy sản",
+          "assetPercent": 2.9
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 2.4
+        },
+        {
+          "industry": "Sản xuất Phụ trợ",
+          "assetPercent": 2.37
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 2.3
+        },
+        {
+          "industry": "Dịch vụ viễn thông",
+          "assetPercent": 1.12
+        }
+      ],
+      "website": "https://wm.vinacapital.com/quy-dau-tu-co-phieu-tiep-can-thi-truong-viet-nam-vesaf",
+      "closedOrderBookAt": "14:40"
     },
     {
       "code": "VCBF-MGF",
@@ -2217,6 +2418,214 @@
       ],
       "website": "https://sgicapital.com.vn/",
       "closedOrderBookAt": "14:30"
+    },
+    {
+      "code": "VEOF",
+      "name": "QUỸ ĐẦU TƯ CỔ PHIẾU DOANH NGHIỆP HÀNG ĐẦU VINACAPITAL",
+      "shortName": "VEOF",
+      "fundType": "Quỹ cổ phiếu",
+      "nav": 30551.82,
+      "navToPrevious": -1.11,
+      "riskLevel": "Trung bình-Cao",
+      "managementFee": 1.75,
+      "totalAssetBillion": 1483.8,
+      "rednessIndex": 0.0492,
+      "estimatedNavChange": 0.5727,
+      "estimatedNav": 30726.79,
+      "badge": {
+        "emoji": "🟢",
+        "label": "Xanh – Thị trường tốt",
+        "color": "green"
+      },
+      "performance": {
+        "navTo1Months": -4.94,
+        "navTo3Months": -6.27,
+        "navTo6Months": -9.88,
+        "navTo12Months": -14.03,
+        "navTo24Months": -1.84,
+        "navTo36Months": 23.45,
+        "navTo60Months": 17.58,
+        "navTo7Years": 107.3,
+        "navToEstablish": 205.52,
+        "annualizedReturn36Months": 7.27
+      },
+      "fees": {
+        "buyPct": 0.0,
+        "sell": [
+          {
+            "label": "< 12 tháng",
+            "months_min": 0,
+            "fee_pct": 2.0
+          },
+          {
+            "label": "12-24 tháng",
+            "months_min": 12,
+            "fee_pct": 1.0
+          },
+          {
+            "label": ">= 24 tháng",
+            "months_min": 24,
+            "fee_pct": 0.0
+          }
+        ],
+        "managementPct": 1.75
+      },
+      "topHoldings": [
+        {
+          "stockCode": "MBB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 7.71,
+          "price": 18.5,
+          "changeFromPrevious": 0.05,
+          "changeFromPreviousPercent": 0.27,
+          "isRed": false
+        },
+        {
+          "stockCode": "CTG",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 6.73,
+          "price": 29.9,
+          "changeFromPrevious": 0.15,
+          "changeFromPreviousPercent": 0.5,
+          "isRed": false
+        },
+        {
+          "stockCode": "HPG",
+          "industry": "Vật liệu xây dựng",
+          "netAssetPercent": 5.6,
+          "price": 20.0,
+          "changeFromPrevious": 0.3,
+          "changeFromPreviousPercent": 1.52,
+          "isRed": false
+        },
+        {
+          "stockCode": "MWG",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 5.54,
+          "price": 70.8,
+          "changeFromPrevious": 1.7,
+          "changeFromPreviousPercent": 2.46,
+          "isRed": false
+        },
+        {
+          "stockCode": "HDB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 5.07,
+          "price": 20.4,
+          "changeFromPrevious": -0.2,
+          "changeFromPreviousPercent": -0.97,
+          "isRed": true
+        },
+        {
+          "stockCode": "FRT",
+          "industry": "Bán lẻ",
+          "netAssetPercent": 4.85,
+          "price": 154.0,
+          "changeFromPrevious": 1.0,
+          "changeFromPreviousPercent": 0.65,
+          "isRed": false
+        },
+        {
+          "stockCode": "VCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.77,
+          "price": 49.35,
+          "changeFromPrevious": 1.65,
+          "changeFromPreviousPercent": 3.46,
+          "isRed": false
+        },
+        {
+          "stockCode": "TCB",
+          "industry": "Ngân hàng",
+          "netAssetPercent": 4.3,
+          "price": 21.05,
+          "changeFromPrevious": 0.2,
+          "changeFromPreviousPercent": 0.96,
+          "isRed": false
+        },
+        {
+          "stockCode": "PHR",
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "netAssetPercent": 3.97,
+          "price": 28.2,
+          "changeFromPrevious": 0.2,
+          "changeFromPreviousPercent": 0.71,
+          "isRed": false
+        },
+        {
+          "stockCode": "REE",
+          "industry": "Thiết bị điện",
+          "netAssetPercent": 3.65,
+          "price": 44.25,
+          "changeFromPrevious": 0.95,
+          "changeFromPreviousPercent": 2.19,
+          "isRed": false
+        }
+      ],
+      "industries": [
+        {
+          "industry": "Ngân hàng",
+          "assetPercent": 28.58
+        },
+        {
+          "industry": "Bán lẻ",
+          "assetPercent": 10.39
+        },
+        {
+          "industry": "Sản xuất Nhựa - Hóa chất",
+          "assetPercent": 8.83
+        },
+        {
+          "industry": "Bất động sản",
+          "assetPercent": 7.5
+        },
+        {
+          "industry": "Vật liệu xây dựng",
+          "assetPercent": 5.6
+        },
+        {
+          "industry": "Vận tải - Kho bãi",
+          "assetPercent": 5.5
+        },
+        {
+          "industry": "Xây dựng",
+          "assetPercent": 5.34
+        },
+        {
+          "industry": "Tiện ích",
+          "assetPercent": 4.14
+        },
+        {
+          "industry": "Thiết bị điện",
+          "assetPercent": 3.65
+        },
+        {
+          "industry": "Khai khoáng",
+          "assetPercent": 2.99
+        },
+        {
+          "industry": "Chứng khoán",
+          "assetPercent": 2.89
+        },
+        {
+          "industry": "Bán buôn",
+          "assetPercent": 2.33
+        },
+        {
+          "industry": "Chế biến thủy sản",
+          "assetPercent": 2.1
+        },
+        {
+          "industry": "Thực phẩm - Đồ uống",
+          "assetPercent": 1.96
+        },
+        {
+          "industry": "Sản xuất Hàng gia dụng",
+          "assetPercent": 0.99
+        }
+      ],
+      "website": "https://wm.vinacapital.com/quy-dau-tu-co-phieu-hung-thinh-veof",
+      "closedOrderBookAt": "14:40"
     },
     {
       "code": "NTPPF",
